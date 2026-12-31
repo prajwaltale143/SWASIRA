@@ -35,7 +35,7 @@ export default function Navbar() {
               <span className="font-serif text-2xl font-bold tracking-tight text-swasira-teal">
                 SWASIRA
               </span>
-              <span className="inline-flex items-center px-2 py-0.5 rounded-full text-[10px] font-semibold tracking-wider bg-swasira-mint text-swasira-teal border border-swasira-mint-border">
+              <span className="inline-flex items-center px-2 py-0.5 rounded-md text-[10px] font-semibold tracking-wider bg-swasira-mint text-swasira-teal border border-swasira-mint-border">
                 SWASTH
               </span>
             </div>
@@ -50,13 +50,13 @@ export default function Navbar() {
           {isAuthenticated ? (
             <div className="flex items-center gap-3 sm:gap-5">
               {/* Streak Counter */}
-              <div className="hidden sm:flex items-center gap-1.5 px-3 py-1.5 bg-swasira-mint-subtle rounded-full border border-swasira-mint-border text-xs font-medium text-swasira-teal">
+              <div className="hidden sm:flex items-center gap-1.5 px-3 py-1.5 bg-swasira-mint-subtle rounded-lg border border-swasira-mint-border text-xs font-medium text-swasira-teal">
                 <Flame className="w-4 h-4 text-swasira-saffron" />
                 <span>Streak: <strong className="font-semibold">{user?.streak ?? 0}d</strong></span>
               </div>
 
               {/* Flex Passes */}
-              <div className="hidden md:flex items-center gap-1.5 px-3 py-1.5 bg-amber-50 rounded-full border border-swasira-amber-border text-xs font-medium text-swasira-amber-dark">
+              <div className="hidden md:flex items-center gap-1.5 px-3 py-1.5 bg-amber-50 rounded-lg border border-swasira-amber-border text-xs font-medium text-swasira-amber-dark">
                 <Shield className="w-3.5 h-3.5 text-swasira-saffron" />
                 <span>{user?.flexPasses ?? 2} Flex Passes</span>
               </div>

@@ -51,7 +51,7 @@ export default function LoginPage() {
             className="bg-white rounded-3xl p-8 sm:p-10 border border-swasira-mint-border shadow-soft"
           >
             <div className="text-center mb-8">
-              <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-swasira-mint text-swasira-teal border border-swasira-mint-border mb-3">
+              <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-md text-xs font-semibold bg-swasira-mint text-swasira-teal border border-swasira-mint-border mb-3">
                 <Sparkles className="w-3.5 h-3.5 text-swasira-saffron" />
                 Welcome Back
               </span>

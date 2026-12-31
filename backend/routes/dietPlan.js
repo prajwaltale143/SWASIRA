@@ -159,7 +159,7 @@ router.post('/:userId/swap', async (req, res, next) => {
 
     if (streakLog.flex_passes_remaining <= 0) {
       return res.status(400).json({
-        error: 'No Flex Passes remaining this week. They will reset next week — your streak remains safe!',
+        error: 'No Flex Passes remaining this week. They will reset next week; your streak remains safe!',
         flexPassesRemaining: 0,
       });
     }

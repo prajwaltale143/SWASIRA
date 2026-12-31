@@ -1,280 +1,4678 @@
-// Seed data: At least 30 authentic homemade Indian dishes + activity nudges
-// Only food data is seeded. Absolutely NO user data is ever seeded.
+// SWASIRA breakfast seed data
+// Existing database structure preserved; only existing fields populated.
+// Nutrient values are approximate per typical serving: carbs/protein/healthy_fats in grams; calcium in mg.
+// Vitamins lists commonly present vitamins/micronutrients, not laboratory measurements.
+// Diet tags are conservative name-based classifications; verify the exact recipe, cooking fat, and accompaniments before use.
+// Jain-friendly dishes must be prepared without onion, garlic, or root vegetables. Vegan dishes must contain no dairy, egg, honey, or other animal-derived ingredients.
+// Allergens include only ingredients evident from the dish name; verify complete recipes before use.
+// suited_conditions remains empty because medical suitability requires reviewed recipes and clinical validation.
 
 const dishes = [
-  // --- BREAKFAST ---
   {
-    name: "Moong Dal Cheela with Mint Coriander Chutney",
-    meal_slot: "breakfast",
-    diet_types: ["Vegetarian", "Vegan", "Jain-friendly", "Eggetarian/Jain-friendly", "Non-Vegetarian"],
-    allergens: [],
-    nutrients: { carbs: 32, protein: 16, vitamins: 18, calcium: 12, healthy_fats: 6 },
-    suited_conditions: ["diabetes-friendly", "PCOD-friendly", "anti-inflammatory", "low-sodium", "period-pain-friendly"]
+    "name": "Missi Roti",
+    "meal_slot": "breakfast",
+    "region": "North India",
+    "state": "Punjab",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan",
+      "Jain-friendly"
+    ],
+    "allergens": [
+      "Gluten (wheat/barley; verify grain used)"
+    ],
+    "nutrients": {
+      "carbs": 48,
+      "protein": 8,
+      "vitamins": "B1, B3, folate",
+      "calcium": 35,
+      "healthy_fats": 4
+    },
+    "suited_conditions": []
   },
   {
-    name: "Rolled Oats Upma with Carrots & Curry Leaves",
-    meal_slot: "breakfast",
-    diet_types: ["Vegetarian", "Vegan", "Jain-friendly", "Eggetarian/Jain-friendly", "Non-Vegetarian"],
-    allergens: ["Gluten"],
-    nutrients: { carbs: 38, protein: 9, vitamins: 20, calcium: 8, healthy_fats: 7 },
-    suited_conditions: ["diabetes-friendly", "Blood Pressure", "migraine-friendly", "anti-inflammatory"]
+    "name": "Besan Chilla",
+    "meal_slot": "breakfast",
+    "region": "North India",
+    "state": "Punjab",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 32,
+      "protein": 13,
+      "vitamins": "B-complex, folate",
+      "calcium": 55,
+      "healthy_fats": 5
+    },
+    "suited_conditions": []
   },
   {
-    name: "Spinach & Flaxseed Poha with Roasted Peanuts",
-    meal_slot: "breakfast",
-    diet_types: ["Vegetarian", "Vegan", "Eggetarian/Jain-friendly", "Non-Vegetarian"],
-    allergens: ["Nuts"],
-    nutrients: { carbs: 40, protein: 8, vitamins: 22, calcium: 14, healthy_fats: 10 },
-    suited_conditions: ["period-pain-friendly", "migraine-friendly", "anti-inflammatory", "thyroid-support"]
+    "name": "Vegetable Paratha",
+    "meal_slot": "breakfast",
+    "region": "North India",
+    "state": "Punjab",
+    "diet_types": [
+      "Vegetarian"
+    ],
+    "allergens": [
+      "Gluten (wheat/barley; verify grain used)"
+    ],
+    "nutrients": {
+      "carbs": 48,
+      "protein": 8,
+      "vitamins": "A, C, K, folate",
+      "calcium": 50,
+      "healthy_fats": 4
+    },
+    "suited_conditions": []
   },
   {
-    name: "Steamed Ragi & Urad Idli with Coconut Chutney",
-    meal_slot: "breakfast",
-    diet_types: ["Vegetarian", "Vegan", "Jain-friendly", "Eggetarian/Jain-friendly", "Non-Vegetarian"],
-    allergens: [],
-    nutrients: { carbs: 36, protein: 11, vitamins: 15, calcium: 24, healthy_fats: 5 },
-    suited_conditions: ["diabetes-friendly", "PCOD-friendly", "immunity-boosting", "period-pain-friendly"]
+    "name": "Paneer Paratha",
+    "meal_slot": "breakfast",
+    "region": "North India",
+    "state": "Punjab",
+    "diet_types": [
+      "Vegetarian"
+    ],
+    "allergens": [
+      "Gluten (wheat/barley; verify grain used)",
+      "Milk"
+    ],
+    "nutrients": {
+      "carbs": 38,
+      "protein": 12,
+      "vitamins": "B2, B12",
+      "calcium": 250,
+      "healthy_fats": 6
+    },
+    "suited_conditions": []
   },
   {
-    name: "Boiled Eggs with Turmeric Pepper Dust & Multigrain Toast",
-    meal_slot: "breakfast",
-    diet_types: ["Non-Vegetarian", "Eggetarian/Jain-friendly"],
-    allergens: ["Eggs", "Gluten"],
-    nutrients: { carbs: 22, protein: 18, vitamins: 16, calcium: 10, healthy_fats: 12 },
-    suited_conditions: ["immunity-boosting", "asthma-friendly", "thyroid-support", "PCOD-friendly"]
+    "name": "Vegetable Dalia",
+    "meal_slot": "breakfast",
+    "region": "North India",
+    "state": "Punjab",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan"
+    ],
+    "allergens": [
+      "Gluten (wheat/barley; verify grain used)"
+    ],
+    "nutrients": {
+      "carbs": 35,
+      "protein": 11,
+      "vitamins": "A, C, K, folate",
+      "calcium": 60,
+      "healthy_fats": 4
+    },
+    "suited_conditions": []
   },
   {
-    name: "Sprouted Green Moong & Methi Salad with Lemon Zest",
-    meal_slot: "breakfast",
-    diet_types: ["Vegetarian", "Vegan", "Jain-friendly", "Eggetarian/Jain-friendly", "Non-Vegetarian"],
-    allergens: [],
-    nutrients: { carbs: 28, protein: 15, vitamins: 30, calcium: 14, healthy_fats: 4 },
-    suited_conditions: ["diabetes-friendly", "immunity-boosting", "PCOD-friendly", "low-sodium"]
+    "name": "Moong Dal Chilla",
+    "meal_slot": "breakfast",
+    "region": "North India",
+    "state": "Punjab",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 27,
+      "protein": 16,
+      "vitamins": "B-complex, folate, iron-related micronutrients",
+      "calcium": 55,
+      "healthy_fats": 5
+    },
+    "suited_conditions": []
   },
   {
-    name: "Besan Cheela with Grated Paneer & Carom Seeds (Ajwain)",
-    meal_slot: "breakfast",
-    diet_types: ["Vegetarian", "Jain-friendly", "Eggetarian/Jain-friendly", "Non-Vegetarian"],
-    allergens: ["Dairy"],
-    nutrients: { carbs: 26, protein: 17, vitamins: 14, calcium: 22, healthy_fats: 11 },
-    suited_conditions: ["PCOD-friendly", "diabetes-friendly", "anti-inflammatory", "migraine-friendly"]
+    "name": "Makki Roti",
+    "meal_slot": "breakfast",
+    "region": "North India",
+    "state": "Punjab",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan",
+      "Jain-friendly"
+    ],
+    "allergens": [
+      "Gluten (wheat/barley; verify grain used)"
+    ],
+    "nutrients": {
+      "carbs": 48,
+      "protein": 8,
+      "vitamins": "B1, B3, folate",
+      "calcium": 35,
+      "healthy_fats": 4
+    },
+    "suited_conditions": []
   },
   {
-    name: "Warm Almond Spiced Porridge with Chia Seeds",
-    meal_slot: "breakfast",
-    diet_types: ["Vegetarian", "Vegan", "Jain-friendly", "Eggetarian/Jain-friendly", "Non-Vegetarian"],
-    allergens: ["Nuts"],
-    nutrients: { carbs: 34, protein: 10, vitamins: 20, calcium: 18, healthy_fats: 14 },
-    suited_conditions: ["migraine-friendly", "Body Pain / Stress", "immunity-boosting"]
-  },
-
-  // --- LUNCH ---
-  {
-    name: "Palak (Spinach) Dal with Brown Rice & Cucumber Raita",
-    meal_slot: "lunch",
-    diet_types: ["Vegetarian", "Jain-friendly", "Eggetarian/Jain-friendly", "Non-Vegetarian"],
-    allergens: ["Dairy"],
-    nutrients: { carbs: 48, protein: 18, vitamins: 28, calcium: 20, healthy_fats: 8 },
-    suited_conditions: ["period-pain-friendly", "Blood Pressure", "migraine-friendly", "anti-inflammatory"]
-  },
-  {
-    name: "Vegan Yellow Moong Dal with Quinoa & Steamed French Beans",
-    meal_slot: "lunch",
-    diet_types: ["Vegetarian", "Vegan", "Jain-friendly", "Eggetarian/Jain-friendly", "Non-Vegetarian"],
-    allergens: [],
-    nutrients: { carbs: 44, protein: 16, vitamins: 22, calcium: 12, healthy_fats: 6 },
-    suited_conditions: ["diabetes-friendly", "Blood Pressure", "asthma-friendly", "low-sodium"]
+    "name": "Bajra Roti",
+    "meal_slot": "breakfast",
+    "region": "North India",
+    "state": "Haryana",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan",
+      "Jain-friendly"
+    ],
+    "allergens": [
+      "Gluten (wheat/barley; verify grain used)"
+    ],
+    "nutrients": {
+      "carbs": 40,
+      "protein": 8,
+      "vitamins": "B-complex, magnesium-related micronutrients",
+      "calcium": 25,
+      "healthy_fats": 5
+    },
+    "suited_conditions": []
   },
   {
-    name: "Grilled Herb Chicken Breast with Steamed Brown Rice & Veggies",
-    meal_slot: "lunch",
-    diet_types: ["Non-Vegetarian"],
-    allergens: [],
-    nutrients: { carbs: 35, protein: 32, vitamins: 18, calcium: 8, healthy_fats: 10 },
-    suited_conditions: ["immunity-boosting", "thyroid-support", "PCOD-friendly", "anti-inflammatory"]
+    "name": "Besan Chilla",
+    "meal_slot": "breakfast",
+    "region": "North India",
+    "state": "Haryana",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 32,
+      "protein": 13,
+      "vitamins": "B-complex, folate",
+      "calcium": 55,
+      "healthy_fats": 5
+    },
+    "suited_conditions": []
   },
   {
-    name: "Methi Thepla with Ginger Curd & Stir-Fried Ivy Gourd (Tindora)",
-    meal_slot: "lunch",
-    diet_types: ["Vegetarian", "Jain-friendly", "Eggetarian/Jain-friendly", "Non-Vegetarian"],
-    allergens: ["Gluten", "Dairy"],
-    nutrients: { carbs: 42, protein: 13, vitamins: 20, calcium: 18, healthy_fats: 9 },
-    suited_conditions: ["diabetes-friendly", "migraine-friendly", "Body Pain / Stress"]
+    "name": "Vegetable Dalia",
+    "meal_slot": "breakfast",
+    "region": "North India",
+    "state": "Haryana",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan"
+    ],
+    "allergens": [
+      "Gluten (wheat/barley; verify grain used)"
+    ],
+    "nutrients": {
+      "carbs": 35,
+      "protein": 11,
+      "vitamins": "A, C, K, folate",
+      "calcium": 60,
+      "healthy_fats": 4
+    },
+    "suited_conditions": []
   },
   {
-    name: "Chole (Chickpea Stew) with Jeera Red Rice & Onion Salad",
-    meal_slot: "lunch",
-    diet_types: ["Vegetarian", "Vegan", "Eggetarian/Jain-friendly", "Non-Vegetarian"],
-    allergens: [],
-    nutrients: { carbs: 54, protein: 19, vitamins: 16, calcium: 14, healthy_fats: 7 },
-    suited_conditions: ["PCOD-friendly", "period-pain-friendly", "anti-inflammatory"]
+    "name": "Makki Roti",
+    "meal_slot": "breakfast",
+    "region": "North India",
+    "state": "Haryana",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan",
+      "Jain-friendly"
+    ],
+    "allergens": [
+      "Gluten (wheat/barley; verify grain used)"
+    ],
+    "nutrients": {
+      "carbs": 48,
+      "protein": 8,
+      "vitamins": "B1, B3, folate",
+      "calcium": 35,
+      "healthy_fats": 4
+    },
+    "suited_conditions": []
   },
   {
-    name: "Sambar with Foxtail Millet & Ash Gourd (Petha) Kootu",
-    meal_slot: "lunch",
-    diet_types: ["Vegetarian", "Vegan", "Jain-friendly", "Eggetarian/Jain-friendly", "Non-Vegetarian"],
-    allergens: [],
-    nutrients: { carbs: 46, protein: 14, vitamins: 26, calcium: 16, healthy_fats: 5 },
-    suited_conditions: ["Blood Pressure", "diabetes-friendly", "low-sodium", "migraine-friendly"]
+    "name": "Moong Dal Khichdi",
+    "meal_slot": "breakfast",
+    "region": "North India",
+    "state": "Haryana",
+    "diet_types": [
+      "Vegetarian"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 37,
+      "protein": 13,
+      "vitamins": "B-complex, folate, iron-related micronutrients",
+      "calcium": 65,
+      "healthy_fats": 6
+    },
+    "suited_conditions": []
   },
   {
-    name: "Steamed Rohu Fish Curry with Turmeric & Steamed Rice",
-    meal_slot: "lunch",
-    diet_types: ["Non-Vegetarian"],
-    allergens: [],
-    nutrients: { carbs: 36, protein: 28, vitamins: 20, calcium: 14, healthy_fats: 11 },
-    suited_conditions: ["asthma-friendly", "anti-inflammatory", "Body Pain / Stress", "immunity-boosting"]
+    "name": "Sattu Drink",
+    "meal_slot": "breakfast",
+    "region": "North India",
+    "state": "Haryana",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan",
+      "Jain-friendly"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 27,
+      "protein": 16,
+      "vitamins": "B-complex, folate, iron-related micronutrients",
+      "calcium": 55,
+      "healthy_fats": 5
+    },
+    "suited_conditions": []
   },
   {
-    name: "Tofu Palak with Jowar (Sorghum) Roti & Tomato Relish",
-    meal_slot: "lunch",
-    diet_types: ["Vegetarian", "Vegan", "Jain-friendly", "Eggetarian/Jain-friendly", "Non-Vegetarian"],
-    allergens: ["Soy"],
-    nutrients: { carbs: 38, protein: 20, vitamins: 25, calcium: 26, healthy_fats: 8 },
-    suited_conditions: ["diabetes-friendly", "PCOD-friendly", "period-pain-friendly"]
+    "name": "Siddu",
+    "meal_slot": "breakfast",
+    "region": "North India",
+    "state": "Himachal Pradesh",
+    "diet_types": [
+      "Vegetarian"
+    ],
+    "allergens": [
+      "Gluten (wheat/barley; verify grain used)"
+    ],
+    "nutrients": {
+      "carbs": 48,
+      "protein": 8,
+      "vitamins": "B1, B3, folate",
+      "calcium": 35,
+      "healthy_fats": 4
+    },
+    "suited_conditions": []
   },
   {
-    name: "Kadhi Pakora (Low-oil) with Millet Khichdi",
-    meal_slot: "lunch",
-    diet_types: ["Vegetarian", "Jain-friendly", "Eggetarian/Jain-friendly", "Non-Vegetarian"],
-    allergens: ["Dairy"],
-    nutrients: { carbs: 44, protein: 13, vitamins: 15, calcium: 18, healthy_fats: 9 },
-    suited_conditions: ["immunity-boosting", "anti-inflammatory", "Body Pain / Stress"]
-  },
-
-  // --- DINNER ---
-  {
-    name: "Warm Moong Dal Khichdi with Roasted Cumin & Steamed Carrots",
-    meal_slot: "dinner",
-    diet_types: ["Vegetarian", "Vegan", "Jain-friendly", "Eggetarian/Jain-friendly", "Non-Vegetarian"],
-    allergens: [],
-    nutrients: { carbs: 42, protein: 14, vitamins: 22, calcium: 10, healthy_fats: 6 },
-    suited_conditions: ["migraine-friendly", "immunity-boosting", "Blood Pressure", "Body Pain / Stress", "asthma-friendly"]
-  },
-  {
-    name: "Lauki (Bottle Gourd) & Tomato Soup with Toasted Pumpkin Seeds",
-    meal_slot: "dinner",
-    diet_types: ["Vegetarian", "Vegan", "Jain-friendly", "Eggetarian/Jain-friendly", "Non-Vegetarian"],
-    allergens: [],
-    nutrients: { carbs: 24, protein: 9, vitamins: 26, calcium: 12, healthy_fats: 7 },
-    suited_conditions: ["Blood Pressure", "diabetes-friendly", "low-sodium", "migraine-friendly"]
+    "name": "Babru",
+    "meal_slot": "breakfast",
+    "region": "North India",
+    "state": "Himachal Pradesh",
+    "diet_types": [
+      "Vegetarian"
+    ],
+    "allergens": [
+      "Gluten (wheat/barley; verify grain used)"
+    ],
+    "nutrients": {
+      "carbs": 48,
+      "protein": 8,
+      "vitamins": "B1, B3, folate",
+      "calcium": 35,
+      "healthy_fats": 4
+    },
+    "suited_conditions": []
   },
   {
-    name: "Paneer Bhurji with 2 Jowar Rotis & Warm Clear Soup",
-    meal_slot: "dinner",
-    diet_types: ["Vegetarian", "Jain-friendly", "Eggetarian/Jain-friendly", "Non-Vegetarian"],
-    allergens: ["Dairy"],
-    nutrients: { carbs: 34, protein: 22, vitamins: 16, calcium: 28, healthy_fats: 12 },
-    suited_conditions: ["diabetes-friendly", "PCOD-friendly", "period-pain-friendly", "thyroid-support"]
+    "name": "Patande",
+    "meal_slot": "breakfast",
+    "region": "North India",
+    "state": "Himachal Pradesh",
+    "diet_types": [
+      "Vegetarian"
+    ],
+    "allergens": [
+      "Gluten (wheat/barley; verify grain used)"
+    ],
+    "nutrients": {
+      "carbs": 48,
+      "protein": 8,
+      "vitamins": "B1, B3, folate",
+      "calcium": 35,
+      "healthy_fats": 4
+    },
+    "suited_conditions": []
   },
   {
-    name: "Baked Salmon or Pomfret with Ginger, Garlic & Steamed Cauliflower",
-    meal_slot: "dinner",
-    diet_types: ["Non-Vegetarian"],
-    allergens: [],
-    nutrients: { carbs: 12, protein: 30, vitamins: 18, calcium: 14, healthy_fats: 15 },
-    suited_conditions: ["asthma-friendly", "anti-inflammatory", "Body Pain / Stress", "migraine-friendly"]
+    "name": "Chana Madra",
+    "meal_slot": "breakfast",
+    "region": "North India",
+    "state": "Himachal Pradesh",
+    "diet_types": [
+      "Vegetarian"
+    ],
+    "allergens": [
+      "Milk"
+    ],
+    "nutrients": {
+      "carbs": 27,
+      "protein": 16,
+      "vitamins": "B-complex, folate, iron-related micronutrients",
+      "calcium": 125,
+      "healthy_fats": 5
+    },
+    "suited_conditions": []
   },
   {
-    name: "Egg Curry (Mild Gravy) with Multigrain Phulka",
-    meal_slot: "dinner",
-    diet_types: ["Non-Vegetarian", "Eggetarian/Jain-friendly"],
-    allergens: ["Eggs", "Gluten"],
-    nutrients: { carbs: 32, protein: 19, vitamins: 16, calcium: 12, healthy_fats: 10 },
-    suited_conditions: ["immunity-boosting", "thyroid-support", "Body Pain / Stress"]
+    "name": "Mandua Roti",
+    "meal_slot": "breakfast",
+    "region": "North India",
+    "state": "Himachal Pradesh",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan",
+      "Jain-friendly"
+    ],
+    "allergens": [
+      "Gluten (wheat/barley; verify grain used)"
+    ],
+    "nutrients": {
+      "carbs": 40,
+      "protein": 8,
+      "vitamins": "B-complex, magnesium-related micronutrients",
+      "calcium": 25,
+      "healthy_fats": 5
+    },
+    "suited_conditions": []
   },
   {
-    name: "Pumpkin & Coconut Milk Curry with Steamed Barnyard Millet",
-    meal_slot: "dinner",
-    diet_types: ["Vegetarian", "Vegan", "Jain-friendly", "Eggetarian/Jain-friendly", "Non-Vegetarian"],
-    allergens: [],
-    nutrients: { carbs: 38, protein: 8, vitamins: 28, calcium: 14, healthy_fats: 11 },
-    suited_conditions: ["Blood Pressure", "migraine-friendly", "anti-inflammatory", "low-sodium"]
+    "name": "Dalia",
+    "meal_slot": "breakfast",
+    "region": "North India",
+    "state": "Himachal Pradesh",
+    "diet_types": [
+      "Vegetarian"
+    ],
+    "allergens": [
+      "Gluten (wheat/barley; verify grain used)"
+    ],
+    "nutrients": {
+      "carbs": 35,
+      "protein": 11,
+      "vitamins": "B-complex, folate, iron-related micronutrients",
+      "calcium": 45,
+      "healthy_fats": 4
+    },
+    "suited_conditions": []
   },
   {
-    name: "Stir-Fried Beans & Tofu with Cumin & Amaranth Roti",
-    meal_slot: "dinner",
-    diet_types: ["Vegetarian", "Vegan", "Jain-friendly", "Eggetarian/Jain-friendly", "Non-Vegetarian"],
-    allergens: ["Soy"],
-    nutrients: { carbs: 30, protein: 19, vitamins: 22, calcium: 24, healthy_fats: 8 },
-    suited_conditions: ["diabetes-friendly", "PCOD-friendly", "period-pain-friendly"]
+    "name": "Mandua Roti",
+    "meal_slot": "breakfast",
+    "region": "North India",
+    "state": "Uttarakhand",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan",
+      "Jain-friendly"
+    ],
+    "allergens": [
+      "Gluten (wheat/barley; verify grain used)"
+    ],
+    "nutrients": {
+      "carbs": 40,
+      "protein": 8,
+      "vitamins": "B-complex, magnesium-related micronutrients",
+      "calcium": 25,
+      "healthy_fats": 5
+    },
+    "suited_conditions": []
   },
   {
-    name: "Masoor Dal (Brown Lentil) Soup with Sautéed Zucchini & Jeera",
-    meal_slot: "dinner",
-    diet_types: ["Vegetarian", "Vegan", "Jain-friendly", "Eggetarian/Jain-friendly", "Non-Vegetarian"],
-    allergens: [],
-    nutrients: { carbs: 32, protein: 15, vitamins: 24, calcium: 11, healthy_fats: 5 },
-    suited_conditions: ["immunity-boosting", "asthma-friendly", "Blood Pressure", "Body Pain / Stress"]
-  },
-
-  // --- SNACKS / REPLACEMENTS ---
-  {
-    name: "Roasted Makhana (Fox Nuts) with Turmeric & Himalayan Pink Salt",
-    meal_slot: "snack",
-    diet_types: ["Vegetarian", "Vegan", "Jain-friendly", "Eggetarian/Jain-friendly", "Non-Vegetarian"],
-    allergens: [],
-    nutrients: { carbs: 22, protein: 5, vitamins: 10, calcium: 12, healthy_fats: 3 },
-    suited_conditions: ["Blood Pressure", "diabetes-friendly", "migraine-friendly", "Body Pain / Stress"]
-  },
-  {
-    name: "Soaked Walnuts & Dried Black Raisins",
-    meal_slot: "snack",
-    diet_types: ["Vegetarian", "Vegan", "Jain-friendly", "Eggetarian/Jain-friendly", "Non-Vegetarian"],
-    allergens: ["Nuts"],
-    nutrients: { carbs: 18, protein: 6, vitamins: 12, calcium: 8, healthy_fats: 16 },
-    suited_conditions: ["migraine-friendly", "Body Pain / Stress", "period-pain-friendly", "immunity-boosting"]
+    "name": "Gahat Paratha",
+    "meal_slot": "breakfast",
+    "region": "North India",
+    "state": "Uttarakhand",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan"
+    ],
+    "allergens": [
+      "Gluten (wheat/barley; verify grain used)"
+    ],
+    "nutrients": {
+      "carbs": 48,
+      "protein": 8,
+      "vitamins": "B1, B3, folate",
+      "calcium": 35,
+      "healthy_fats": 4
+    },
+    "suited_conditions": []
   },
   {
-    name: "Golden Turmeric Ashwagandha Almond Milk (or Warm Oat Milk)",
-    meal_slot: "snack",
-    diet_types: ["Vegetarian", "Vegan", "Jain-friendly", "Eggetarian/Jain-friendly", "Non-Vegetarian"],
-    allergens: ["Nuts"],
-    nutrients: { carbs: 14, protein: 5, vitamins: 16, calcium: 20, healthy_fats: 7 },
-    suited_conditions: ["anti-inflammatory", "Body Pain / Stress", "immunity-boosting", "period-pain-friendly"]
-  },
-
-  // --- ACTIVITY NUDGES ---
-  {
-    name: "Gentle Anulom Vilom Pranayama (10 mins) & Warm Water Hydration",
-    meal_slot: "activity_nudge",
-    diet_types: ["Vegetarian", "Vegan", "Jain-friendly", "Eggetarian/Jain-friendly", "Non-Vegetarian"],
-    allergens: [],
-    nutrients: { carbs: 0, protein: 0, vitamins: 0, calcium: 0, healthy_fats: 0 },
-    suited_conditions: ["asthma-friendly", "Blood Pressure", "migraine-friendly", "Body Pain / Stress"]
-  },
-  {
-    name: "Brisk 15-Minute Sunlight Walk & Spinal Stretches",
-    meal_slot: "activity_nudge",
-    diet_types: ["Vegetarian", "Vegan", "Jain-friendly", "Eggetarian/Jain-friendly", "Non-Vegetarian"],
-    allergens: [],
-    nutrients: { carbs: 0, protein: 0, vitamins: 0, calcium: 0, healthy_fats: 0 },
-    suited_conditions: ["diabetes-friendly", "PCOD-friendly", "immunity-boosting", "thyroid-support"]
+    "name": "Jhangora Porridge",
+    "meal_slot": "breakfast",
+    "region": "North India",
+    "state": "Uttarakhand",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan",
+      "Jain-friendly"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 40,
+      "protein": 8,
+      "vitamins": "B1, B3, folate",
+      "calcium": 45,
+      "healthy_fats": 4
+    },
+    "suited_conditions": []
   },
   {
-    name: "Post-Meal 1000 Steps Stroll (Shatapawali) & Pelvic Relaxation",
-    meal_slot: "activity_nudge",
-    diet_types: ["Vegetarian", "Vegan", "Jain-friendly", "Eggetarian/Jain-friendly", "Non-Vegetarian"],
-    allergens: [],
-    nutrients: { carbs: 0, protein: 0, vitamins: 0, calcium: 0, healthy_fats: 0 },
-    suited_conditions: ["period-pain-friendly", "diabetes-friendly", "Body Pain / Stress"]
+    "name": "Aloo Ke Gutke",
+    "meal_slot": "breakfast",
+    "region": "North India",
+    "state": "Uttarakhand",
+    "diet_types": [
+      "Vegetarian"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 42,
+      "protein": 10,
+      "vitamins": "A, C, B-complex, folate",
+      "calcium": 65,
+      "healthy_fats": 6
+    },
+    "suited_conditions": []
   },
   {
-    name: "Deep Diaphragmatic Breathing & Neck Mobility Release",
-    meal_slot: "activity_nudge",
-    diet_types: ["Vegetarian", "Vegan", "Jain-friendly", "Eggetarian/Jain-friendly", "Non-Vegetarian"],
-    allergens: [],
-    nutrients: { carbs: 0, protein: 0, vitamins: 0, calcium: 0, healthy_fats: 0 },
-    suited_conditions: ["migraine-friendly", "Body Pain / Stress", "asthma-friendly", "Blood Pressure"]
+    "name": "Bhatt Ki Churkani",
+    "meal_slot": "breakfast",
+    "region": "North India",
+    "state": "Uttarakhand",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 32,
+      "protein": 13,
+      "vitamins": "B-complex, folate",
+      "calcium": 55,
+      "healthy_fats": 5
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Chainsoo",
+    "meal_slot": "breakfast",
+    "region": "North India",
+    "state": "Uttarakhand",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 32,
+      "protein": 13,
+      "vitamins": "B-complex, folate",
+      "calcium": 55,
+      "healthy_fats": 5
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Moong Dal Chilla",
+    "meal_slot": "breakfast",
+    "region": "North India",
+    "state": "Uttar Pradesh",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 27,
+      "protein": 16,
+      "vitamins": "B-complex, folate, iron-related micronutrients",
+      "calcium": 55,
+      "healthy_fats": 5
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Sattu Paratha",
+    "meal_slot": "breakfast",
+    "region": "North India",
+    "state": "Uttar Pradesh",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan"
+    ],
+    "allergens": [
+      "Gluten (wheat/barley; verify grain used)"
+    ],
+    "nutrients": {
+      "carbs": 43,
+      "protein": 11,
+      "vitamins": "B-complex, folate, iron-related micronutrients",
+      "calcium": 35,
+      "healthy_fats": 4
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Vegetable Poha",
+    "meal_slot": "breakfast",
+    "region": "North India",
+    "state": "Uttar Pradesh",
+    "diet_types": [
+      "Vegetarian"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 52,
+      "protein": 7,
+      "vitamins": "A, C, K, folate",
+      "calcium": 45,
+      "healthy_fats": 3
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Dalia",
+    "meal_slot": "breakfast",
+    "region": "North India",
+    "state": "Uttar Pradesh",
+    "diet_types": [
+      "Vegetarian"
+    ],
+    "allergens": [
+      "Gluten (wheat/barley; verify grain used)"
+    ],
+    "nutrients": {
+      "carbs": 35,
+      "protein": 11,
+      "vitamins": "B-complex, folate, iron-related micronutrients",
+      "calcium": 45,
+      "healthy_fats": 4
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Bedmi Puri",
+    "meal_slot": "breakfast",
+    "region": "North India",
+    "state": "Uttar Pradesh",
+    "diet_types": [
+      "Vegetarian"
+    ],
+    "allergens": [
+      "Gluten (wheat/barley; verify grain used)"
+    ],
+    "nutrients": {
+      "carbs": 38,
+      "protein": 8,
+      "vitamins": "B-complex",
+      "calcium": 35,
+      "healthy_fats": 14
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Chana Ghugni",
+    "meal_slot": "breakfast",
+    "region": "North India",
+    "state": "Uttar Pradesh",
+    "diet_types": [
+      "Vegetarian"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 27,
+      "protein": 16,
+      "vitamins": "B-complex, folate, iron-related micronutrients",
+      "calcium": 55,
+      "healthy_fats": 5
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Besan Chilla",
+    "meal_slot": "breakfast",
+    "region": "North India",
+    "state": "Uttar Pradesh",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 32,
+      "protein": 13,
+      "vitamins": "B-complex, folate",
+      "calcium": 55,
+      "healthy_fats": 5
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Bajra Khichdi",
+    "meal_slot": "breakfast",
+    "region": "North India",
+    "state": "Rajasthan",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan",
+      "Jain-friendly"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 42,
+      "protein": 10,
+      "vitamins": "A, C, B-complex, folate",
+      "calcium": 65,
+      "healthy_fats": 6
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Bajra Roti",
+    "meal_slot": "breakfast",
+    "region": "North India",
+    "state": "Rajasthan",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan",
+      "Jain-friendly"
+    ],
+    "allergens": [
+      "Gluten (wheat/barley; verify grain used)"
+    ],
+    "nutrients": {
+      "carbs": 40,
+      "protein": 8,
+      "vitamins": "B-complex, magnesium-related micronutrients",
+      "calcium": 25,
+      "healthy_fats": 5
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Moong Dal Chilla",
+    "meal_slot": "breakfast",
+    "region": "North India",
+    "state": "Rajasthan",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 27,
+      "protein": 16,
+      "vitamins": "B-complex, folate, iron-related micronutrients",
+      "calcium": 55,
+      "healthy_fats": 5
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Rab",
+    "meal_slot": "breakfast",
+    "region": "North India",
+    "state": "Rajasthan",
+    "diet_types": [
+      "Vegetarian"
+    ],
+    "allergens": [
+      "Milk"
+    ],
+    "nutrients": {
+      "carbs": 38,
+      "protein": 12,
+      "vitamins": "B2, B12",
+      "calcium": 180,
+      "healthy_fats": 6
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Gatte Ki Sabzi with Roti",
+    "meal_slot": "breakfast",
+    "region": "North India",
+    "state": "Rajasthan",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan"
+    ],
+    "allergens": [
+      "Gluten (wheat/barley; verify grain used)"
+    ],
+    "nutrients": {
+      "carbs": 48,
+      "protein": 8,
+      "vitamins": "B1, B3, folate",
+      "calcium": 35,
+      "healthy_fats": 4
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Methi Thepla",
+    "meal_slot": "breakfast",
+    "region": "North India",
+    "state": "Rajasthan",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan"
+    ],
+    "allergens": [
+      "Gluten (wheat/barley; verify grain used)"
+    ],
+    "nutrients": {
+      "carbs": 48,
+      "protein": 8,
+      "vitamins": "A, C, K, folate",
+      "calcium": 50,
+      "healthy_fats": 4
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Vegetable Dalia",
+    "meal_slot": "breakfast",
+    "region": "North India",
+    "state": "Rajasthan",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan"
+    ],
+    "allergens": [
+      "Gluten (wheat/barley; verify grain used)"
+    ],
+    "nutrients": {
+      "carbs": 35,
+      "protein": 11,
+      "vitamins": "A, C, K, folate",
+      "calcium": 60,
+      "healthy_fats": 4
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Vegetable Poha",
+    "meal_slot": "breakfast",
+    "region": "North India",
+    "state": "Delhi",
+    "diet_types": [
+      "Vegetarian"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 52,
+      "protein": 7,
+      "vitamins": "A, C, K, folate",
+      "calcium": 45,
+      "healthy_fats": 3
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Besan Chilla",
+    "meal_slot": "breakfast",
+    "region": "North India",
+    "state": "Delhi",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 32,
+      "protein": 13,
+      "vitamins": "B-complex, folate",
+      "calcium": 55,
+      "healthy_fats": 5
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Stuffed Paratha",
+    "meal_slot": "breakfast",
+    "region": "North India",
+    "state": "Delhi",
+    "diet_types": [
+      "Vegetarian"
+    ],
+    "allergens": [
+      "Gluten (wheat/barley; verify grain used)"
+    ],
+    "nutrients": {
+      "carbs": 48,
+      "protein": 8,
+      "vitamins": "B1, B3, folate",
+      "calcium": 35,
+      "healthy_fats": 4
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Vegetable Dalia",
+    "meal_slot": "breakfast",
+    "region": "North India",
+    "state": "Delhi",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan"
+    ],
+    "allergens": [
+      "Gluten (wheat/barley; verify grain used)"
+    ],
+    "nutrients": {
+      "carbs": 35,
+      "protein": 11,
+      "vitamins": "A, C, K, folate",
+      "calcium": 60,
+      "healthy_fats": 4
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Sprouts Chaat",
+    "meal_slot": "breakfast",
+    "region": "North India",
+    "state": "Delhi",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 37,
+      "protein": 13,
+      "vitamins": "B-complex, folate, iron-related micronutrients",
+      "calcium": 65,
+      "healthy_fats": 6
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Paneer Bhurji",
+    "meal_slot": "breakfast",
+    "region": "North India",
+    "state": "Delhi",
+    "diet_types": [
+      "Vegetarian"
+    ],
+    "allergens": [
+      "Milk"
+    ],
+    "nutrients": {
+      "carbs": 38,
+      "protein": 12,
+      "vitamins": "B2, B12",
+      "calcium": 250,
+      "healthy_fats": 6
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Girda Roti",
+    "meal_slot": "breakfast",
+    "region": "North India",
+    "state": "Jammu and Kashmir",
+    "diet_types": [
+      "Vegetarian"
+    ],
+    "allergens": [
+      "Gluten (wheat/barley; verify grain used)"
+    ],
+    "nutrients": {
+      "carbs": 48,
+      "protein": 8,
+      "vitamins": "B1, B3, folate",
+      "calcium": 35,
+      "healthy_fats": 4
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Kalari Kulcha",
+    "meal_slot": "breakfast",
+    "region": "North India",
+    "state": "Jammu and Kashmir",
+    "diet_types": [
+      "Vegetarian"
+    ],
+    "allergens": [
+      "Gluten (wheat/barley; verify grain used)"
+    ],
+    "nutrients": {
+      "carbs": 48,
+      "protein": 8,
+      "vitamins": "B1, B3, folate",
+      "calcium": 35,
+      "healthy_fats": 4
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Haakh with Rice",
+    "meal_slot": "breakfast",
+    "region": "North India",
+    "state": "Jammu and Kashmir",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 52,
+      "protein": 7,
+      "vitamins": "A, C, K, folate",
+      "calcium": 45,
+      "healthy_fats": 3
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Traditional Kashmiri Bread",
+    "meal_slot": "breakfast",
+    "region": "North India",
+    "state": "Jammu and Kashmir",
+    "diet_types": [
+      "Vegetarian"
+    ],
+    "allergens": [
+      "Gluten (wheat/barley; verify grain used)"
+    ],
+    "nutrients": {
+      "carbs": 48,
+      "protein": 8,
+      "vitamins": "B1, B3, folate",
+      "calcium": 35,
+      "healthy_fats": 4
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Vegetable Dalia",
+    "meal_slot": "breakfast",
+    "region": "North India",
+    "state": "Jammu and Kashmir",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan"
+    ],
+    "allergens": [
+      "Gluten (wheat/barley; verify grain used)"
+    ],
+    "nutrients": {
+      "carbs": 35,
+      "protein": 11,
+      "vitamins": "A, C, K, folate",
+      "calcium": 60,
+      "healthy_fats": 4
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Kanda Poha",
+    "meal_slot": "breakfast",
+    "region": "West India",
+    "state": "Maharashtra",
+    "diet_types": [
+      "Vegetarian"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 24,
+      "protein": 15,
+      "vitamins": "A, D, B12, choline",
+      "calcium": 70,
+      "healthy_fats": 9
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Kanda Batata Poha",
+    "meal_slot": "breakfast",
+    "region": "West India",
+    "state": "Maharashtra",
+    "diet_types": [
+      "Vegetarian"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 24,
+      "protein": 15,
+      "vitamins": "A, D, B12, choline",
+      "calcium": 70,
+      "healthy_fats": 9
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Thalipeeth",
+    "meal_slot": "breakfast",
+    "region": "West India",
+    "state": "Maharashtra",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan",
+      "Jain-friendly"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 42,
+      "protein": 10,
+      "vitamins": "A, C, B-complex, folate",
+      "calcium": 65,
+      "healthy_fats": 6
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Sabudana Khichdi",
+    "meal_slot": "breakfast",
+    "region": "West India",
+    "state": "Maharashtra",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 42,
+      "protein": 10,
+      "vitamins": "A, C, B-complex, folate",
+      "calcium": 65,
+      "healthy_fats": 6
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Ghavan",
+    "meal_slot": "breakfast",
+    "region": "West India",
+    "state": "Maharashtra",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan",
+      "Jain-friendly"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 42,
+      "protein": 10,
+      "vitamins": "A, C, B-complex, folate",
+      "calcium": 65,
+      "healthy_fats": 6
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Amboli",
+    "meal_slot": "breakfast",
+    "region": "West India",
+    "state": "Maharashtra",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan",
+      "Jain-friendly"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 42,
+      "protein": 10,
+      "vitamins": "A, C, B-complex, folate",
+      "calcium": 65,
+      "healthy_fats": 6
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Vegetable Upma",
+    "meal_slot": "breakfast",
+    "region": "West India",
+    "state": "Maharashtra",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 42,
+      "protein": 10,
+      "vitamins": "A, C, K, folate",
+      "calcium": 80,
+      "healthy_fats": 6
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Pithla Bhakri",
+    "meal_slot": "breakfast",
+    "region": "West India",
+    "state": "Maharashtra",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 32,
+      "protein": 13,
+      "vitamins": "B-complex, folate",
+      "calcium": 55,
+      "healthy_fats": 5
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Misal",
+    "meal_slot": "breakfast",
+    "region": "West India",
+    "state": "Maharashtra",
+    "diet_types": [
+      "Vegetarian"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 42,
+      "protein": 10,
+      "vitamins": "A, C, B-complex, folate",
+      "calcium": 65,
+      "healthy_fats": 6
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Dadpe Pohe",
+    "meal_slot": "breakfast",
+    "region": "West India",
+    "state": "Maharashtra",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 52,
+      "protein": 7,
+      "vitamins": "B1, B3",
+      "calcium": 30,
+      "healthy_fats": 3
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Sprouts Usal",
+    "meal_slot": "breakfast",
+    "region": "West India",
+    "state": "Maharashtra",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 27,
+      "protein": 16,
+      "vitamins": "B-complex, folate, iron-related micronutrients",
+      "calcium": 55,
+      "healthy_fats": 5
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Nachni Satva",
+    "meal_slot": "breakfast",
+    "region": "West India",
+    "state": "Maharashtra",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan",
+      "Jain-friendly"
+    ],
+    "allergens": [
+      "Milk"
+    ],
+    "nutrients": {
+      "carbs": 32,
+      "protein": 13,
+      "vitamins": "B-complex, folate",
+      "calcium": 55,
+      "healthy_fats": 5
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Jowar Bhakri with Vegetable Curry",
+    "meal_slot": "breakfast",
+    "region": "West India",
+    "state": "Maharashtra",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 40,
+      "protein": 8,
+      "vitamins": "A, C, K, folate",
+      "calcium": 40,
+      "healthy_fats": 5
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Dhirde",
+    "meal_slot": "breakfast",
+    "region": "West India",
+    "state": "Maharashtra",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan",
+      "Jain-friendly"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 42,
+      "protein": 10,
+      "vitamins": "A, C, B-complex, folate",
+      "calcium": 65,
+      "healthy_fats": 6
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Appe",
+    "meal_slot": "breakfast",
+    "region": "West India",
+    "state": "Maharashtra",
+    "diet_types": [
+      "Vegetarian"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 42,
+      "protein": 10,
+      "vitamins": "A, C, B-complex, folate",
+      "calcium": 65,
+      "healthy_fats": 6
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Thepla",
+    "meal_slot": "breakfast",
+    "region": "West India",
+    "state": "Gujarat",
+    "diet_types": [
+      "Vegetarian"
+    ],
+    "allergens": [
+      "Gluten (wheat/barley; verify grain used)"
+    ],
+    "nutrients": {
+      "carbs": 48,
+      "protein": 8,
+      "vitamins": "B1, B3, folate",
+      "calcium": 35,
+      "healthy_fats": 4
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Handvo",
+    "meal_slot": "breakfast",
+    "region": "West India",
+    "state": "Gujarat",
+    "diet_types": [
+      "Vegetarian"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 42,
+      "protein": 10,
+      "vitamins": "A, C, B-complex, folate",
+      "calcium": 65,
+      "healthy_fats": 6
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Khaman Dhokla",
+    "meal_slot": "breakfast",
+    "region": "West India",
+    "state": "Gujarat",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 42,
+      "protein": 10,
+      "vitamins": "A, C, B-complex, folate",
+      "calcium": 65,
+      "healthy_fats": 6
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Methi Muthiya",
+    "meal_slot": "breakfast",
+    "region": "West India",
+    "state": "Gujarat",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 38,
+      "protein": 8,
+      "vitamins": "A, C, K, folate",
+      "calcium": 50,
+      "healthy_fats": 14
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Bajra Rotla",
+    "meal_slot": "breakfast",
+    "region": "West India",
+    "state": "Gujarat",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 40,
+      "protein": 8,
+      "vitamins": "B-complex, magnesium-related micronutrients",
+      "calcium": 25,
+      "healthy_fats": 5
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Vegetable Dhokla",
+    "meal_slot": "breakfast",
+    "region": "West India",
+    "state": "Gujarat",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 42,
+      "protein": 10,
+      "vitamins": "A, C, K, folate",
+      "calcium": 80,
+      "healthy_fats": 6
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Sev Khamani",
+    "meal_slot": "breakfast",
+    "region": "West India",
+    "state": "Gujarat",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 42,
+      "protein": 10,
+      "vitamins": "A, C, B-complex, folate",
+      "calcium": 65,
+      "healthy_fats": 6
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Khichu",
+    "meal_slot": "breakfast",
+    "region": "West India",
+    "state": "Gujarat",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan",
+      "Jain-friendly"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 42,
+      "protein": 10,
+      "vitamins": "A, C, B-complex, folate",
+      "calcium": 65,
+      "healthy_fats": 6
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Sprouts Chaat",
+    "meal_slot": "breakfast",
+    "region": "West India",
+    "state": "Gujarat",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 37,
+      "protein": 13,
+      "vitamins": "B-complex, folate, iron-related micronutrients",
+      "calcium": 65,
+      "healthy_fats": 6
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Vegetable Upma",
+    "meal_slot": "breakfast",
+    "region": "West India",
+    "state": "Gujarat",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 42,
+      "protein": 10,
+      "vitamins": "A, C, K, folate",
+      "calcium": 80,
+      "healthy_fats": 6
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Sanna",
+    "meal_slot": "breakfast",
+    "region": "West India",
+    "state": "Goa",
+    "diet_types": [
+      "Vegetarian"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 42,
+      "protein": 10,
+      "vitamins": "A, C, B-complex, folate",
+      "calcium": 65,
+      "healthy_fats": 6
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Goan Poee",
+    "meal_slot": "breakfast",
+    "region": "West India",
+    "state": "Goa",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan"
+    ],
+    "allergens": [
+      "Gluten (wheat/barley; verify grain used)"
+    ],
+    "nutrients": {
+      "carbs": 48,
+      "protein": 8,
+      "vitamins": "B1, B3, folate",
+      "calcium": 35,
+      "healthy_fats": 4
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Amboli",
+    "meal_slot": "breakfast",
+    "region": "West India",
+    "state": "Goa",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan",
+      "Jain-friendly"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 42,
+      "protein": 10,
+      "vitamins": "A, C, B-complex, folate",
+      "calcium": 65,
+      "healthy_fats": 6
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Nachni Satva",
+    "meal_slot": "breakfast",
+    "region": "West India",
+    "state": "Goa",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan",
+      "Jain-friendly"
+    ],
+    "allergens": [
+      "Milk"
+    ],
+    "nutrients": {
+      "carbs": 32,
+      "protein": 13,
+      "vitamins": "B-complex, folate",
+      "calcium": 55,
+      "healthy_fats": 5
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Vegetable Bhaji with Bread",
+    "meal_slot": "breakfast",
+    "region": "West India",
+    "state": "Goa",
+    "diet_types": [
+      "Vegetarian"
+    ],
+    "allergens": [
+      "Gluten (wheat/barley; verify grain used)"
+    ],
+    "nutrients": {
+      "carbs": 48,
+      "protein": 8,
+      "vitamins": "A, C, K, folate",
+      "calcium": 50,
+      "healthy_fats": 4
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Rice Porridge",
+    "meal_slot": "breakfast",
+    "region": "West India",
+    "state": "Goa",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan",
+      "Jain-friendly"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 40,
+      "protein": 8,
+      "vitamins": "B1, B3, folate",
+      "calcium": 45,
+      "healthy_fats": 4
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Ragi Porridge",
+    "meal_slot": "breakfast",
+    "region": "West India",
+    "state": "Goa",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan",
+      "Jain-friendly"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 40,
+      "protein": 8,
+      "vitamins": "B1, B3, folate",
+      "calcium": 45,
+      "healthy_fats": 4
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Rice Bhakri",
+    "meal_slot": "breakfast",
+    "region": "West India",
+    "state": "Dadra and Nagar Haveli and Daman and Diu",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan",
+      "Jain-friendly"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 52,
+      "protein": 7,
+      "vitamins": "B1, B3",
+      "calcium": 30,
+      "healthy_fats": 3
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Nachni Preparations",
+    "meal_slot": "breakfast",
+    "region": "West India",
+    "state": "Dadra and Nagar Haveli and Daman and Diu",
+    "diet_types": [
+      "Vegetarian"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 40,
+      "protein": 8,
+      "vitamins": "B-complex, magnesium-related micronutrients",
+      "calcium": 25,
+      "healthy_fats": 5
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Vegetable Bhaji",
+    "meal_slot": "breakfast",
+    "region": "West India",
+    "state": "Dadra and Nagar Haveli and Daman and Diu",
+    "diet_types": [
+      "Vegetarian"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 42,
+      "protein": 10,
+      "vitamins": "A, C, K, folate",
+      "calcium": 80,
+      "healthy_fats": 6
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Rice Porridge",
+    "meal_slot": "breakfast",
+    "region": "West India",
+    "state": "Dadra and Nagar Haveli and Daman and Diu",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan",
+      "Jain-friendly"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 40,
+      "protein": 8,
+      "vitamins": "B1, B3, folate",
+      "calcium": 45,
+      "healthy_fats": 4
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Traditional Millet Roti",
+    "meal_slot": "breakfast",
+    "region": "West India",
+    "state": "Dadra and Nagar Haveli and Daman and Diu",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan",
+      "Jain-friendly"
+    ],
+    "allergens": [
+      "Gluten (wheat/barley; verify grain used)"
+    ],
+    "nutrients": {
+      "carbs": 40,
+      "protein": 8,
+      "vitamins": "B-complex, magnesium-related micronutrients",
+      "calcium": 25,
+      "healthy_fats": 5
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Idli",
+    "meal_slot": "breakfast",
+    "region": "South India",
+    "state": "Tamil Nadu",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan",
+      "Jain-friendly"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 42,
+      "protein": 10,
+      "vitamins": "A, C, B-complex, folate",
+      "calcium": 65,
+      "healthy_fats": 6
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Ragi Idli",
+    "meal_slot": "breakfast",
+    "region": "South India",
+    "state": "Tamil Nadu",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan",
+      "Jain-friendly"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 40,
+      "protein": 8,
+      "vitamins": "B-complex, magnesium-related micronutrients",
+      "calcium": 25,
+      "healthy_fats": 5
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Ragi Dosa",
+    "meal_slot": "breakfast",
+    "region": "South India",
+    "state": "Tamil Nadu",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan",
+      "Jain-friendly"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 40,
+      "protein": 8,
+      "vitamins": "B-complex, magnesium-related micronutrients",
+      "calcium": 25,
+      "healthy_fats": 5
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Adai",
+    "meal_slot": "breakfast",
+    "region": "South India",
+    "state": "Tamil Nadu",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 32,
+      "protein": 13,
+      "vitamins": "B-complex, folate",
+      "calcium": 55,
+      "healthy_fats": 5
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Ven Pongal",
+    "meal_slot": "breakfast",
+    "region": "South India",
+    "state": "Tamil Nadu",
+    "diet_types": [
+      "Vegetarian"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 42,
+      "protein": 10,
+      "vitamins": "A, C, B-complex, folate",
+      "calcium": 65,
+      "healthy_fats": 6
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Kambu Koozh",
+    "meal_slot": "breakfast",
+    "region": "South India",
+    "state": "Tamil Nadu",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan",
+      "Jain-friendly"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 40,
+      "protein": 8,
+      "vitamins": "B-complex, magnesium-related micronutrients",
+      "calcium": 25,
+      "healthy_fats": 5
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Vegetable Upma",
+    "meal_slot": "breakfast",
+    "region": "South India",
+    "state": "Tamil Nadu",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 42,
+      "protein": 10,
+      "vitamins": "A, C, K, folate",
+      "calcium": 80,
+      "healthy_fats": 6
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Paniyaram",
+    "meal_slot": "breakfast",
+    "region": "South India",
+    "state": "Tamil Nadu",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 42,
+      "protein": 10,
+      "vitamins": "A, C, B-complex, folate",
+      "calcium": 65,
+      "healthy_fats": 6
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Millet Dosa",
+    "meal_slot": "breakfast",
+    "region": "South India",
+    "state": "Tamil Nadu",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan",
+      "Jain-friendly"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 40,
+      "protein": 8,
+      "vitamins": "B-complex, magnesium-related micronutrients",
+      "calcium": 25,
+      "healthy_fats": 5
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Rava Idli",
+    "meal_slot": "breakfast",
+    "region": "South India",
+    "state": "Tamil Nadu",
+    "diet_types": [
+      "Vegetarian"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 42,
+      "protein": 10,
+      "vitamins": "A, C, B-complex, folate",
+      "calcium": 65,
+      "healthy_fats": 6
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Thinai Upma",
+    "meal_slot": "breakfast",
+    "region": "South India",
+    "state": "Tamil Nadu",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 40,
+      "protein": 8,
+      "vitamins": "B-complex, magnesium-related micronutrients",
+      "calcium": 25,
+      "healthy_fats": 5
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Vegetable Uttapam",
+    "meal_slot": "breakfast",
+    "region": "South India",
+    "state": "Tamil Nadu",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 42,
+      "protein": 10,
+      "vitamins": "A, C, K, folate",
+      "calcium": 80,
+      "healthy_fats": 6
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Idiyappam",
+    "meal_slot": "breakfast",
+    "region": "South India",
+    "state": "Tamil Nadu",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan",
+      "Jain-friendly"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 42,
+      "protein": 10,
+      "vitamins": "A, C, B-complex, folate",
+      "calcium": 65,
+      "healthy_fats": 6
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Pesarattu",
+    "meal_slot": "breakfast",
+    "region": "South India",
+    "state": "Tamil Nadu",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 27,
+      "protein": 16,
+      "vitamins": "B-complex, folate, iron-related micronutrients",
+      "calcium": 55,
+      "healthy_fats": 5
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Sundal",
+    "meal_slot": "breakfast",
+    "region": "South India",
+    "state": "Tamil Nadu",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 27,
+      "protein": 16,
+      "vitamins": "B-complex, folate, iron-related micronutrients",
+      "calcium": 55,
+      "healthy_fats": 5
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Puttu with Kadala Curry",
+    "meal_slot": "breakfast",
+    "region": "South India",
+    "state": "Kerala",
+    "diet_types": [
+      "Vegetarian"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 27,
+      "protein": 16,
+      "vitamins": "B-complex, folate, iron-related micronutrients",
+      "calcium": 125,
+      "healthy_fats": 5
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Appam with Vegetable Stew",
+    "meal_slot": "breakfast",
+    "region": "South India",
+    "state": "Kerala",
+    "diet_types": [
+      "Vegetarian"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 42,
+      "protein": 10,
+      "vitamins": "A, C, K, folate",
+      "calcium": 80,
+      "healthy_fats": 6
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Idiyappam",
+    "meal_slot": "breakfast",
+    "region": "South India",
+    "state": "Kerala",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan",
+      "Jain-friendly"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 42,
+      "protein": 10,
+      "vitamins": "A, C, B-complex, folate",
+      "calcium": 65,
+      "healthy_fats": 6
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Ragi Puttu",
+    "meal_slot": "breakfast",
+    "region": "South India",
+    "state": "Kerala",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan",
+      "Jain-friendly"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 40,
+      "protein": 8,
+      "vitamins": "B-complex, magnesium-related micronutrients",
+      "calcium": 25,
+      "healthy_fats": 5
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Dosa",
+    "meal_slot": "breakfast",
+    "region": "South India",
+    "state": "Kerala",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan",
+      "Jain-friendly"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 42,
+      "protein": 10,
+      "vitamins": "A, C, B-complex, folate",
+      "calcium": 65,
+      "healthy_fats": 6
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Ela Ada",
+    "meal_slot": "breakfast",
+    "region": "South India",
+    "state": "Kerala",
+    "diet_types": [
+      "Vegetarian"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 42,
+      "protein": 10,
+      "vitamins": "A, C, B-complex, folate",
+      "calcium": 65,
+      "healthy_fats": 6
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Vegetable Upma",
+    "meal_slot": "breakfast",
+    "region": "South India",
+    "state": "Kerala",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 42,
+      "protein": 10,
+      "vitamins": "A, C, K, folate",
+      "calcium": 80,
+      "healthy_fats": 6
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Oats Porridge",
+    "meal_slot": "breakfast",
+    "region": "South India",
+    "state": "Kerala",
+    "diet_types": [
+      "Vegetarian"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 40,
+      "protein": 8,
+      "vitamins": "B1, B3, folate",
+      "calcium": 45,
+      "healthy_fats": 4
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Green Gram Curry with Puttu",
+    "meal_slot": "breakfast",
+    "region": "South India",
+    "state": "Kerala",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 37,
+      "protein": 13,
+      "vitamins": "B-complex, folate, iron-related micronutrients",
+      "calcium": 65,
+      "healthy_fats": 6
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Kanji with Green Gram",
+    "meal_slot": "breakfast",
+    "region": "South India",
+    "state": "Kerala",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan",
+      "Jain-friendly"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 35,
+      "protein": 11,
+      "vitamins": "B-complex, folate, iron-related micronutrients",
+      "calcium": 45,
+      "healthy_fats": 4
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Ragi Dosa",
+    "meal_slot": "breakfast",
+    "region": "South India",
+    "state": "Karnataka",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan",
+      "Jain-friendly"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 40,
+      "protein": 8,
+      "vitamins": "B-complex, magnesium-related micronutrients",
+      "calcium": 25,
+      "healthy_fats": 5
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Neer Dosa",
+    "meal_slot": "breakfast",
+    "region": "South India",
+    "state": "Karnataka",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan",
+      "Jain-friendly"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 42,
+      "protein": 10,
+      "vitamins": "A, C, B-complex, folate",
+      "calcium": 65,
+      "healthy_fats": 6
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Akki Roti",
+    "meal_slot": "breakfast",
+    "region": "South India",
+    "state": "Karnataka",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan",
+      "Jain-friendly"
+    ],
+    "allergens": [
+      "Gluten (wheat/barley; verify grain used)"
+    ],
+    "nutrients": {
+      "carbs": 48,
+      "protein": 8,
+      "vitamins": "B1, B3, folate",
+      "calcium": 35,
+      "healthy_fats": 4
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Rava Idli",
+    "meal_slot": "breakfast",
+    "region": "South India",
+    "state": "Karnataka",
+    "diet_types": [
+      "Vegetarian"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 42,
+      "protein": 10,
+      "vitamins": "A, C, B-complex, folate",
+      "calcium": 65,
+      "healthy_fats": 6
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Uppittu",
+    "meal_slot": "breakfast",
+    "region": "South India",
+    "state": "Karnataka",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 42,
+      "protein": 10,
+      "vitamins": "A, C, B-complex, folate",
+      "calcium": 65,
+      "healthy_fats": 6
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Maddur Vada",
+    "meal_slot": "breakfast",
+    "region": "South India",
+    "state": "Karnataka",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 38,
+      "protein": 8,
+      "vitamins": "B-complex",
+      "calcium": 35,
+      "healthy_fats": 14
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Millet Idli",
+    "meal_slot": "breakfast",
+    "region": "South India",
+    "state": "Karnataka",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan",
+      "Jain-friendly"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 40,
+      "protein": 8,
+      "vitamins": "B-complex, magnesium-related micronutrients",
+      "calcium": 25,
+      "healthy_fats": 5
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Vegetable Avalakki",
+    "meal_slot": "breakfast",
+    "region": "South India",
+    "state": "Karnataka",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 52,
+      "protein": 7,
+      "vitamins": "A, C, K, folate",
+      "calcium": 45,
+      "healthy_fats": 3
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Ragi Ambli",
+    "meal_slot": "breakfast",
+    "region": "South India",
+    "state": "Karnataka",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan",
+      "Jain-friendly"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 40,
+      "protein": 8,
+      "vitamins": "B-complex, magnesium-related micronutrients",
+      "calcium": 25,
+      "healthy_fats": 5
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Vegetable Dosa",
+    "meal_slot": "breakfast",
+    "region": "South India",
+    "state": "Karnataka",
+    "diet_types": [
+      "Vegetarian"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 42,
+      "protein": 10,
+      "vitamins": "A, C, K, folate",
+      "calcium": 80,
+      "healthy_fats": 6
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Set Dosa",
+    "meal_slot": "breakfast",
+    "region": "South India",
+    "state": "Karnataka",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 42,
+      "protein": 10,
+      "vitamins": "A, C, B-complex, folate",
+      "calcium": 65,
+      "healthy_fats": 6
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Idli with Sambar",
+    "meal_slot": "breakfast",
+    "region": "South India",
+    "state": "Karnataka",
+    "diet_types": [
+      "Vegetarian"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 42,
+      "protein": 10,
+      "vitamins": "A, C, B-complex, folate",
+      "calcium": 65,
+      "healthy_fats": 6
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Pesarattu",
+    "meal_slot": "breakfast",
+    "region": "South India",
+    "state": "Andhra Pradesh",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 27,
+      "protein": 16,
+      "vitamins": "B-complex, folate, iron-related micronutrients",
+      "calcium": 55,
+      "healthy_fats": 5
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Upma Pesarattu",
+    "meal_slot": "breakfast",
+    "region": "South India",
+    "state": "Andhra Pradesh",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 27,
+      "protein": 16,
+      "vitamins": "B-complex, folate, iron-related micronutrients",
+      "calcium": 55,
+      "healthy_fats": 5
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Idli",
+    "meal_slot": "breakfast",
+    "region": "South India",
+    "state": "Andhra Pradesh",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan",
+      "Jain-friendly"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 42,
+      "protein": 10,
+      "vitamins": "A, C, B-complex, folate",
+      "calcium": 65,
+      "healthy_fats": 6
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Ragi Sangati",
+    "meal_slot": "breakfast",
+    "region": "South India",
+    "state": "Andhra Pradesh",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan",
+      "Jain-friendly"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 40,
+      "protein": 8,
+      "vitamins": "B-complex, magnesium-related micronutrients",
+      "calcium": 25,
+      "healthy_fats": 5
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Atukula Upma",
+    "meal_slot": "breakfast",
+    "region": "South India",
+    "state": "Andhra Pradesh",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 52,
+      "protein": 7,
+      "vitamins": "B1, B3",
+      "calcium": 30,
+      "healthy_fats": 3
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Dibba Rotti",
+    "meal_slot": "breakfast",
+    "region": "South India",
+    "state": "Andhra Pradesh",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan",
+      "Jain-friendly"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 42,
+      "protein": 10,
+      "vitamins": "A, C, B-complex, folate",
+      "calcium": 65,
+      "healthy_fats": 6
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Minapa Dosa",
+    "meal_slot": "breakfast",
+    "region": "South India",
+    "state": "Andhra Pradesh",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan",
+      "Jain-friendly"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 42,
+      "protein": 10,
+      "vitamins": "A, C, B-complex, folate",
+      "calcium": 65,
+      "healthy_fats": 6
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Vegetable Upma",
+    "meal_slot": "breakfast",
+    "region": "South India",
+    "state": "Andhra Pradesh",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 42,
+      "protein": 10,
+      "vitamins": "A, C, K, folate",
+      "calcium": 80,
+      "healthy_fats": 6
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Pesara Punugulu",
+    "meal_slot": "breakfast",
+    "region": "South India",
+    "state": "Andhra Pradesh",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 33,
+      "protein": 11,
+      "vitamins": "B-complex, folate, iron-related micronutrients",
+      "calcium": 35,
+      "healthy_fats": 14
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Millet Dosa",
+    "meal_slot": "breakfast",
+    "region": "South India",
+    "state": "Andhra Pradesh",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan",
+      "Jain-friendly"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 40,
+      "protein": 8,
+      "vitamins": "B-complex, magnesium-related micronutrients",
+      "calcium": 25,
+      "healthy_fats": 5
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Sarva Pindi",
+    "meal_slot": "breakfast",
+    "region": "South India",
+    "state": "Telangana",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan",
+      "Jain-friendly"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 42,
+      "protein": 10,
+      "vitamins": "A, C, B-complex, folate",
+      "calcium": 65,
+      "healthy_fats": 6
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Pesarattu",
+    "meal_slot": "breakfast",
+    "region": "South India",
+    "state": "Telangana",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 27,
+      "protein": 16,
+      "vitamins": "B-complex, folate, iron-related micronutrients",
+      "calcium": 55,
+      "healthy_fats": 5
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Jonna Roti",
+    "meal_slot": "breakfast",
+    "region": "South India",
+    "state": "Telangana",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan",
+      "Jain-friendly"
+    ],
+    "allergens": [
+      "Gluten (wheat/barley; verify grain used)"
+    ],
+    "nutrients": {
+      "carbs": 48,
+      "protein": 8,
+      "vitamins": "B1, B3, folate",
+      "calcium": 35,
+      "healthy_fats": 4
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Atukula Upma",
+    "meal_slot": "breakfast",
+    "region": "South India",
+    "state": "Telangana",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 52,
+      "protein": 7,
+      "vitamins": "B1, B3",
+      "calcium": 30,
+      "healthy_fats": 3
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Ragi Sangati",
+    "meal_slot": "breakfast",
+    "region": "South India",
+    "state": "Telangana",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan",
+      "Jain-friendly"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 40,
+      "protein": 8,
+      "vitamins": "B-complex, magnesium-related micronutrients",
+      "calcium": 25,
+      "healthy_fats": 5
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Idli",
+    "meal_slot": "breakfast",
+    "region": "South India",
+    "state": "Telangana",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan",
+      "Jain-friendly"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 42,
+      "protein": 10,
+      "vitamins": "A, C, B-complex, folate",
+      "calcium": 65,
+      "healthy_fats": 6
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Vegetable Dosa",
+    "meal_slot": "breakfast",
+    "region": "South India",
+    "state": "Telangana",
+    "diet_types": [
+      "Vegetarian"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 42,
+      "protein": 10,
+      "vitamins": "A, C, K, folate",
+      "calcium": 80,
+      "healthy_fats": 6
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Millet Upma",
+    "meal_slot": "breakfast",
+    "region": "South India",
+    "state": "Telangana",
+    "diet_types": [
+      "Vegetarian"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 40,
+      "protein": 8,
+      "vitamins": "B-complex, magnesium-related micronutrients",
+      "calcium": 25,
+      "healthy_fats": 5
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Pesara Pappu Dosa",
+    "meal_slot": "breakfast",
+    "region": "South India",
+    "state": "Telangana",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan",
+      "Jain-friendly"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 37,
+      "protein": 13,
+      "vitamins": "B-complex, folate, iron-related micronutrients",
+      "calcium": 65,
+      "healthy_fats": 6
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Chirer Pulao",
+    "meal_slot": "breakfast",
+    "region": "East India",
+    "state": "West Bengal",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan",
+      "Jain-friendly"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 52,
+      "protein": 7,
+      "vitamins": "B1, B3",
+      "calcium": 30,
+      "healthy_fats": 3
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Chire Doi",
+    "meal_slot": "breakfast",
+    "region": "East India",
+    "state": "West Bengal",
+    "diet_types": [
+      "Vegetarian"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 52,
+      "protein": 7,
+      "vitamins": "B1, B3",
+      "calcium": 30,
+      "healthy_fats": 3
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Vegetable Suji",
+    "meal_slot": "breakfast",
+    "region": "East India",
+    "state": "West Bengal",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 42,
+      "protein": 10,
+      "vitamins": "A, C, K, folate",
+      "calcium": 80,
+      "healthy_fats": 6
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Roti with Vegetable Curry",
+    "meal_slot": "breakfast",
+    "region": "East India",
+    "state": "West Bengal",
+    "diet_types": [
+      "Vegetarian"
+    ],
+    "allergens": [
+      "Gluten (wheat/barley; verify grain used)"
+    ],
+    "nutrients": {
+      "carbs": 48,
+      "protein": 8,
+      "vitamins": "A, C, K, folate",
+      "calcium": 50,
+      "healthy_fats": 4
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Ghugni",
+    "meal_slot": "breakfast",
+    "region": "East India",
+    "state": "West Bengal",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 27,
+      "protein": 16,
+      "vitamins": "B-complex, folate, iron-related micronutrients",
+      "calcium": 55,
+      "healthy_fats": 5
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Moong Dal Chilla",
+    "meal_slot": "breakfast",
+    "region": "East India",
+    "state": "West Bengal",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 27,
+      "protein": 16,
+      "vitamins": "B-complex, folate, iron-related micronutrients",
+      "calcium": 55,
+      "healthy_fats": 5
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Vegetable Khichdi",
+    "meal_slot": "breakfast",
+    "region": "East India",
+    "state": "West Bengal",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 42,
+      "protein": 10,
+      "vitamins": "A, C, K, folate",
+      "calcium": 80,
+      "healthy_fats": 6
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Dalia",
+    "meal_slot": "breakfast",
+    "region": "East India",
+    "state": "West Bengal",
+    "diet_types": [
+      "Vegetarian"
+    ],
+    "allergens": [
+      "Gluten (wheat/barley; verify grain used)"
+    ],
+    "nutrients": {
+      "carbs": 35,
+      "protein": 11,
+      "vitamins": "B-complex, folate, iron-related micronutrients",
+      "calcium": 45,
+      "healthy_fats": 4
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Chakuli Pitha",
+    "meal_slot": "breakfast",
+    "region": "East India",
+    "state": "Odisha",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan",
+      "Jain-friendly"
+    ],
+    "allergens": [
+      "Gluten (wheat/barley; verify grain used)"
+    ],
+    "nutrients": {
+      "carbs": 52,
+      "protein": 7,
+      "vitamins": "B1, B3",
+      "calcium": 30,
+      "healthy_fats": 3
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Manda Pitha",
+    "meal_slot": "breakfast",
+    "region": "East India",
+    "state": "Odisha",
+    "diet_types": [
+      "Vegetarian"
+    ],
+    "allergens": [
+      "Gluten (wheat/barley; verify grain used)"
+    ],
+    "nutrients": {
+      "carbs": 24,
+      "protein": 15,
+      "vitamins": "A, D, B12, choline",
+      "calcium": 70,
+      "healthy_fats": 9
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Enduri Pitha",
+    "meal_slot": "breakfast",
+    "region": "East India",
+    "state": "Odisha",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan",
+      "Jain-friendly"
+    ],
+    "allergens": [
+      "Gluten (wheat/barley; verify grain used)"
+    ],
+    "nutrients": {
+      "carbs": 52,
+      "protein": 7,
+      "vitamins": "B1, B3",
+      "calcium": 30,
+      "healthy_fats": 3
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Chuda Kadamba",
+    "meal_slot": "breakfast",
+    "region": "East India",
+    "state": "Odisha",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 52,
+      "protein": 7,
+      "vitamins": "B1, B3",
+      "calcium": 30,
+      "healthy_fats": 3
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Dahi Chuda",
+    "meal_slot": "breakfast",
+    "region": "East India",
+    "state": "Odisha",
+    "diet_types": [
+      "Vegetarian"
+    ],
+    "allergens": [
+      "Milk"
+    ],
+    "nutrients": {
+      "carbs": 38,
+      "protein": 12,
+      "vitamins": "B2, B12",
+      "calcium": 250,
+      "healthy_fats": 6
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Dalma",
+    "meal_slot": "breakfast",
+    "region": "East India",
+    "state": "Odisha",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 27,
+      "protein": 16,
+      "vitamins": "B-complex, folate, iron-related micronutrients",
+      "calcium": 55,
+      "healthy_fats": 5
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Vegetable Upma",
+    "meal_slot": "breakfast",
+    "region": "East India",
+    "state": "Odisha",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 42,
+      "protein": 10,
+      "vitamins": "A, C, K, folate",
+      "calcium": 80,
+      "healthy_fats": 6
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Suji Porridge",
+    "meal_slot": "breakfast",
+    "region": "East India",
+    "state": "Odisha",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan",
+      "Jain-friendly"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 40,
+      "protein": 8,
+      "vitamins": "B1, B3, folate",
+      "calcium": 45,
+      "healthy_fats": 4
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Sattu Paratha",
+    "meal_slot": "breakfast",
+    "region": "East India",
+    "state": "Bihar",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan"
+    ],
+    "allergens": [
+      "Gluten (wheat/barley; verify grain used)"
+    ],
+    "nutrients": {
+      "carbs": 43,
+      "protein": 11,
+      "vitamins": "B-complex, folate, iron-related micronutrients",
+      "calcium": 35,
+      "healthy_fats": 4
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Chana Ghugni",
+    "meal_slot": "breakfast",
+    "region": "East India",
+    "state": "Bihar",
+    "diet_types": [
+      "Vegetarian"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 27,
+      "protein": 16,
+      "vitamins": "B-complex, folate, iron-related micronutrients",
+      "calcium": 55,
+      "healthy_fats": 5
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Chura Dahi",
+    "meal_slot": "breakfast",
+    "region": "East India",
+    "state": "Bihar",
+    "diet_types": [
+      "Vegetarian"
+    ],
+    "allergens": [
+      "Milk"
+    ],
+    "nutrients": {
+      "carbs": 38,
+      "protein": 12,
+      "vitamins": "B2, B12",
+      "calcium": 250,
+      "healthy_fats": 6
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Litti",
+    "meal_slot": "breakfast",
+    "region": "East India",
+    "state": "Bihar",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan"
+    ],
+    "allergens": [
+      "Gluten (wheat/barley; verify grain used)"
+    ],
+    "nutrients": {
+      "carbs": 48,
+      "protein": 8,
+      "vitamins": "B1, B3, folate",
+      "calcium": 35,
+      "healthy_fats": 4
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Dal Pitha",
+    "meal_slot": "breakfast",
+    "region": "East India",
+    "state": "Bihar",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan",
+      "Jain-friendly"
+    ],
+    "allergens": [
+      "Gluten (wheat/barley; verify grain used)"
+    ],
+    "nutrients": {
+      "carbs": 27,
+      "protein": 16,
+      "vitamins": "B-complex, folate, iron-related micronutrients",
+      "calcium": 55,
+      "healthy_fats": 5
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Sattu Drink",
+    "meal_slot": "breakfast",
+    "region": "East India",
+    "state": "Bihar",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan",
+      "Jain-friendly"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 27,
+      "protein": 16,
+      "vitamins": "B-complex, folate, iron-related micronutrients",
+      "calcium": 55,
+      "healthy_fats": 5
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Moong Dal Chilla",
+    "meal_slot": "breakfast",
+    "region": "East India",
+    "state": "Bihar",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 27,
+      "protein": 16,
+      "vitamins": "B-complex, folate, iron-related micronutrients",
+      "calcium": 55,
+      "healthy_fats": 5
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Vegetable Dalia",
+    "meal_slot": "breakfast",
+    "region": "East India",
+    "state": "Bihar",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan"
+    ],
+    "allergens": [
+      "Gluten (wheat/barley; verify grain used)"
+    ],
+    "nutrients": {
+      "carbs": 35,
+      "protein": 11,
+      "vitamins": "A, C, K, folate",
+      "calcium": 60,
+      "healthy_fats": 4
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Dhuska",
+    "meal_slot": "breakfast",
+    "region": "East India",
+    "state": "Jharkhand",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan"
+    ],
+    "allergens": [
+      "Gluten (wheat/barley; verify grain used)"
+    ],
+    "nutrients": {
+      "carbs": 42,
+      "protein": 10,
+      "vitamins": "A, C, B-complex, folate",
+      "calcium": 65,
+      "healthy_fats": 6
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Chilka Roti",
+    "meal_slot": "breakfast",
+    "region": "East India",
+    "state": "Jharkhand",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan",
+      "Jain-friendly"
+    ],
+    "allergens": [
+      "Gluten (wheat/barley; verify grain used)"
+    ],
+    "nutrients": {
+      "carbs": 48,
+      "protein": 8,
+      "vitamins": "B1, B3, folate",
+      "calcium": 35,
+      "healthy_fats": 4
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Madua Roti",
+    "meal_slot": "breakfast",
+    "region": "East India",
+    "state": "Jharkhand",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan",
+      "Jain-friendly"
+    ],
+    "allergens": [
+      "Gluten (wheat/barley; verify grain used)"
+    ],
+    "nutrients": {
+      "carbs": 40,
+      "protein": 8,
+      "vitamins": "B-complex, magnesium-related micronutrients",
+      "calcium": 25,
+      "healthy_fats": 5
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Sattu Drink",
+    "meal_slot": "breakfast",
+    "region": "East India",
+    "state": "Jharkhand",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan",
+      "Jain-friendly"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 27,
+      "protein": 16,
+      "vitamins": "B-complex, folate, iron-related micronutrients",
+      "calcium": 55,
+      "healthy_fats": 5
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Pitha",
+    "meal_slot": "breakfast",
+    "region": "East India",
+    "state": "Jharkhand",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan"
+    ],
+    "allergens": [
+      "Gluten (wheat/barley; verify grain used)"
+    ],
+    "nutrients": {
+      "carbs": 52,
+      "protein": 7,
+      "vitamins": "B1, B3",
+      "calcium": 30,
+      "healthy_fats": 3
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Vegetable Rice Porridge",
+    "meal_slot": "breakfast",
+    "region": "East India",
+    "state": "Jharkhand",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 40,
+      "protein": 8,
+      "vitamins": "A, C, K, folate",
+      "calcium": 60,
+      "healthy_fats": 4
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Chana Ghugni",
+    "meal_slot": "breakfast",
+    "region": "East India",
+    "state": "Jharkhand",
+    "diet_types": [
+      "Vegetarian"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 27,
+      "protein": 16,
+      "vitamins": "B-complex, folate, iron-related micronutrients",
+      "calcium": 55,
+      "healthy_fats": 5
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Jolpan",
+    "meal_slot": "breakfast",
+    "region": "Northeast India",
+    "state": "Assam",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 40,
+      "protein": 8,
+      "vitamins": "B1, B3, folate",
+      "calcium": 45,
+      "healthy_fats": 4
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Chira Doi Gur",
+    "meal_slot": "breakfast",
+    "region": "Northeast India",
+    "state": "Assam",
+    "diet_types": [
+      "Vegetarian"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 52,
+      "protein": 7,
+      "vitamins": "B1, B3",
+      "calcium": 30,
+      "healthy_fats": 3
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Komal Saul",
+    "meal_slot": "breakfast",
+    "region": "Northeast India",
+    "state": "Assam",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan",
+      "Jain-friendly"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 52,
+      "protein": 7,
+      "vitamins": "B1, B3",
+      "calcium": 30,
+      "healthy_fats": 3
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Bora Saul",
+    "meal_slot": "breakfast",
+    "region": "Northeast India",
+    "state": "Assam",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan",
+      "Jain-friendly"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 52,
+      "protein": 7,
+      "vitamins": "B1, B3",
+      "calcium": 30,
+      "healthy_fats": 3
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Sunga Saul",
+    "meal_slot": "breakfast",
+    "region": "Northeast India",
+    "state": "Assam",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan",
+      "Jain-friendly"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 52,
+      "protein": 7,
+      "vitamins": "B1, B3",
+      "calcium": 30,
+      "healthy_fats": 3
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Rice Porridge",
+    "meal_slot": "breakfast",
+    "region": "Northeast India",
+    "state": "Assam",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan",
+      "Jain-friendly"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 40,
+      "protein": 8,
+      "vitamins": "B1, B3, folate",
+      "calcium": 45,
+      "healthy_fats": 4
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Vegetable Khichdi",
+    "meal_slot": "breakfast",
+    "region": "Northeast India",
+    "state": "Assam",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 42,
+      "protein": 10,
+      "vitamins": "A, C, K, folate",
+      "calcium": 80,
+      "healthy_fats": 6
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Chira with Curd and Fruits",
+    "meal_slot": "breakfast",
+    "region": "Northeast India",
+    "state": "Assam",
+    "diet_types": [
+      "Vegetarian"
+    ],
+    "allergens": [
+      "Milk"
+    ],
+    "nutrients": {
+      "carbs": 38,
+      "protein": 12,
+      "vitamins": "B2, B12",
+      "calcium": 250,
+      "healthy_fats": 6
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Khura",
+    "meal_slot": "breakfast",
+    "region": "Northeast India",
+    "state": "Arunachal Pradesh",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan",
+      "Jain-friendly"
+    ],
+    "allergens": [
+      "Gluten (wheat/barley; verify grain used)"
+    ],
+    "nutrients": {
+      "carbs": 42,
+      "protein": 10,
+      "vitamins": "A, C, B-complex, folate",
+      "calcium": 65,
+      "healthy_fats": 6
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Zan",
+    "meal_slot": "breakfast",
+    "region": "Northeast India",
+    "state": "Arunachal Pradesh",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan",
+      "Jain-friendly"
+    ],
+    "allergens": [
+      "Gluten (wheat/barley; verify grain used)"
+    ],
+    "nutrients": {
+      "carbs": 42,
+      "protein": 10,
+      "vitamins": "A, C, B-complex, folate",
+      "calcium": 65,
+      "healthy_fats": 6
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Thukpa",
+    "meal_slot": "breakfast",
+    "region": "Northeast India",
+    "state": "Arunachal Pradesh",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan"
+    ],
+    "allergens": [
+      "Gluten (wheat/barley; verify grain used)"
+    ],
+    "nutrients": {
+      "carbs": 42,
+      "protein": 10,
+      "vitamins": "A, C, B-complex, folate",
+      "calcium": 65,
+      "healthy_fats": 6
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Rice Porridge",
+    "meal_slot": "breakfast",
+    "region": "Northeast India",
+    "state": "Arunachal Pradesh",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan",
+      "Jain-friendly"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 40,
+      "protein": 8,
+      "vitamins": "B1, B3, folate",
+      "calcium": 45,
+      "healthy_fats": 4
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Vegetable Soup",
+    "meal_slot": "breakfast",
+    "region": "Northeast India",
+    "state": "Arunachal Pradesh",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 25,
+      "protein": 7,
+      "vitamins": "A, C, K, folate",
+      "calcium": 70,
+      "healthy_fats": 4
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Buckwheat Pancakes",
+    "meal_slot": "breakfast",
+    "region": "Northeast India",
+    "state": "Arunachal Pradesh",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan",
+      "Jain-friendly"
+    ],
+    "allergens": [
+      "Gluten (wheat/barley; verify grain used)"
+    ],
+    "nutrients": {
+      "carbs": 40,
+      "protein": 8,
+      "vitamins": "B-complex, magnesium-related micronutrients",
+      "calcium": 25,
+      "healthy_fats": 5
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Chak Hao Porridge",
+    "meal_slot": "breakfast",
+    "region": "Northeast India",
+    "state": "Manipur",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan",
+      "Jain-friendly"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 40,
+      "protein": 8,
+      "vitamins": "B1, B3, folate",
+      "calcium": 45,
+      "healthy_fats": 4
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Singju",
+    "meal_slot": "breakfast",
+    "region": "Northeast India",
+    "state": "Manipur",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 42,
+      "protein": 10,
+      "vitamins": "A, C, K, folate",
+      "calcium": 80,
+      "healthy_fats": 6
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Chamthong",
+    "meal_slot": "breakfast",
+    "region": "Northeast India",
+    "state": "Manipur",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 25,
+      "protein": 7,
+      "vitamins": "A, C, folate",
+      "calcium": 55,
+      "healthy_fats": 4
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Kangshoi",
+    "meal_slot": "breakfast",
+    "region": "Northeast India",
+    "state": "Manipur",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 25,
+      "protein": 7,
+      "vitamins": "A, C, folate",
+      "calcium": 55,
+      "healthy_fats": 4
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Vegetable Rice Porridge",
+    "meal_slot": "breakfast",
+    "region": "Northeast India",
+    "state": "Manipur",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 40,
+      "protein": 8,
+      "vitamins": "A, C, K, folate",
+      "calcium": 60,
+      "healthy_fats": 4
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Black Rice Porridge",
+    "meal_slot": "breakfast",
+    "region": "Northeast India",
+    "state": "Manipur",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan",
+      "Jain-friendly"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 40,
+      "protein": 8,
+      "vitamins": "B1, B3, folate",
+      "calcium": 45,
+      "healthy_fats": 4
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Pumaloi",
+    "meal_slot": "breakfast",
+    "region": "Northeast India",
+    "state": "Meghalaya",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan",
+      "Jain-friendly"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 52,
+      "protein": 7,
+      "vitamins": "B1, B3",
+      "calcium": 30,
+      "healthy_fats": 3
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Pukhlein",
+    "meal_slot": "breakfast",
+    "region": "Northeast India",
+    "state": "Meghalaya",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 38,
+      "protein": 8,
+      "vitamins": "B-complex",
+      "calcium": 35,
+      "healthy_fats": 14
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Jadoh",
+    "meal_slot": "breakfast",
+    "region": "Northeast India",
+    "state": "Meghalaya",
+    "diet_types": [
+      "Non-Vegetarian"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 42,
+      "protein": 10,
+      "vitamins": "A, C, B-complex, folate",
+      "calcium": 65,
+      "healthy_fats": 6
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Rice Porridge",
+    "meal_slot": "breakfast",
+    "region": "Northeast India",
+    "state": "Meghalaya",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan",
+      "Jain-friendly"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 40,
+      "protein": 8,
+      "vitamins": "B1, B3, folate",
+      "calcium": 45,
+      "healthy_fats": 4
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Vegetable Soup",
+    "meal_slot": "breakfast",
+    "region": "Northeast India",
+    "state": "Meghalaya",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 25,
+      "protein": 7,
+      "vitamins": "A, C, K, folate",
+      "calcium": 70,
+      "healthy_fats": 4
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Traditional Rice Preparations",
+    "meal_slot": "breakfast",
+    "region": "Northeast India",
+    "state": "Meghalaya",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan",
+      "Jain-friendly"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 42,
+      "protein": 10,
+      "vitamins": "A, C, B-complex, folate",
+      "calcium": 65,
+      "healthy_fats": 6
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Bai",
+    "meal_slot": "breakfast",
+    "region": "Northeast India",
+    "state": "Mizoram",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 25,
+      "protein": 7,
+      "vitamins": "A, C, folate",
+      "calcium": 55,
+      "healthy_fats": 4
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Sawhchiar",
+    "meal_slot": "breakfast",
+    "region": "Northeast India",
+    "state": "Mizoram",
+    "diet_types": [
+      "Non-Vegetarian"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 42,
+      "protein": 10,
+      "vitamins": "A, C, B-complex, folate",
+      "calcium": 65,
+      "healthy_fats": 6
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Chhangban",
+    "meal_slot": "breakfast",
+    "region": "Northeast India",
+    "state": "Mizoram",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan",
+      "Jain-friendly"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 42,
+      "protein": 10,
+      "vitamins": "A, C, B-complex, folate",
+      "calcium": 65,
+      "healthy_fats": 6
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Vegetable Rice Porridge",
+    "meal_slot": "breakfast",
+    "region": "Northeast India",
+    "state": "Mizoram",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 40,
+      "protein": 8,
+      "vitamins": "A, C, K, folate",
+      "calcium": 60,
+      "healthy_fats": 4
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Rice with Boiled Vegetables",
+    "meal_slot": "breakfast",
+    "region": "Northeast India",
+    "state": "Mizoram",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 52,
+      "protein": 7,
+      "vitamins": "A, C, K, folate",
+      "calcium": 45,
+      "healthy_fats": 3
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Galho",
+    "meal_slot": "breakfast",
+    "region": "Northeast India",
+    "state": "Nagaland",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 42,
+      "protein": 10,
+      "vitamins": "A, C, B-complex, folate",
+      "calcium": 65,
+      "healthy_fats": 6
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Rice with Boiled Vegetables",
+    "meal_slot": "breakfast",
+    "region": "Northeast India",
+    "state": "Nagaland",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 52,
+      "protein": 7,
+      "vitamins": "A, C, K, folate",
+      "calcium": 45,
+      "healthy_fats": 3
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Vegetable Soup",
+    "meal_slot": "breakfast",
+    "region": "Northeast India",
+    "state": "Nagaland",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 25,
+      "protein": 7,
+      "vitamins": "A, C, K, folate",
+      "calcium": 70,
+      "healthy_fats": 4
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Fermented Bamboo Shoot Preparations",
+    "meal_slot": "breakfast",
+    "region": "Northeast India",
+    "state": "Nagaland",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 42,
+      "protein": 10,
+      "vitamins": "A, C, B-complex, folate",
+      "calcium": 65,
+      "healthy_fats": 6
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Millet Porridge",
+    "meal_slot": "breakfast",
+    "region": "Northeast India",
+    "state": "Nagaland",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan",
+      "Jain-friendly"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 40,
+      "protein": 8,
+      "vitamins": "B1, B3, folate",
+      "calcium": 45,
+      "healthy_fats": 4
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Chakhwi",
+    "meal_slot": "breakfast",
+    "region": "Northeast India",
+    "state": "Tripura",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 42,
+      "protein": 10,
+      "vitamins": "A, C, B-complex, folate",
+      "calcium": 65,
+      "healthy_fats": 6
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Chira-based Preparations",
+    "meal_slot": "breakfast",
+    "region": "Northeast India",
+    "state": "Tripura",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 52,
+      "protein": 7,
+      "vitamins": "B1, B3",
+      "calcium": 30,
+      "healthy_fats": 3
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Vegetable Rice Porridge",
+    "meal_slot": "breakfast",
+    "region": "Northeast India",
+    "state": "Tripura",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 40,
+      "protein": 8,
+      "vitamins": "A, C, K, folate",
+      "calcium": 60,
+      "healthy_fats": 4
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Traditional Vegetable Preparations",
+    "meal_slot": "breakfast",
+    "region": "Northeast India",
+    "state": "Tripura",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 42,
+      "protein": 10,
+      "vitamins": "A, C, K, folate",
+      "calcium": 80,
+      "healthy_fats": 6
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Rice with Green Vegetables",
+    "meal_slot": "breakfast",
+    "region": "Northeast India",
+    "state": "Tripura",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 52,
+      "protein": 7,
+      "vitamins": "A, C, K, folate",
+      "calcium": 45,
+      "healthy_fats": 3
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Gundruk Soup",
+    "meal_slot": "breakfast",
+    "region": "Northeast India",
+    "state": "Sikkim",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 25,
+      "protein": 7,
+      "vitamins": "A, C, folate",
+      "calcium": 55,
+      "healthy_fats": 4
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Thukpa",
+    "meal_slot": "breakfast",
+    "region": "Northeast India",
+    "state": "Sikkim",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan"
+    ],
+    "allergens": [
+      "Gluten (wheat/barley; verify grain used)"
+    ],
+    "nutrients": {
+      "carbs": 42,
+      "protein": 10,
+      "vitamins": "A, C, B-complex, folate",
+      "calcium": 65,
+      "healthy_fats": 6
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Sel Roti",
+    "meal_slot": "breakfast",
+    "region": "Northeast India",
+    "state": "Sikkim",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan",
+      "Jain-friendly"
+    ],
+    "allergens": [
+      "Gluten (wheat/barley; verify grain used)"
+    ],
+    "nutrients": {
+      "carbs": 38,
+      "protein": 8,
+      "vitamins": "B-complex",
+      "calcium": 35,
+      "healthy_fats": 14
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Tibetan-style Vegetable Porridge",
+    "meal_slot": "breakfast",
+    "region": "Northeast India",
+    "state": "Sikkim",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 40,
+      "protein": 8,
+      "vitamins": "A, C, K, folate",
+      "calcium": 60,
+      "healthy_fats": 4
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Buckwheat Pancakes",
+    "meal_slot": "breakfast",
+    "region": "Northeast India",
+    "state": "Sikkim",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan",
+      "Jain-friendly"
+    ],
+    "allergens": [
+      "Gluten (wheat/barley; verify grain used)"
+    ],
+    "nutrients": {
+      "carbs": 40,
+      "protein": 8,
+      "vitamins": "B-complex, magnesium-related micronutrients",
+      "calcium": 25,
+      "healthy_fats": 5
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Vegetable Soup",
+    "meal_slot": "breakfast",
+    "region": "Northeast India",
+    "state": "Sikkim",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 25,
+      "protein": 7,
+      "vitamins": "A, C, K, folate",
+      "calcium": 70,
+      "healthy_fats": 4
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Indori Poha",
+    "meal_slot": "breakfast",
+    "region": "Central India",
+    "state": "Madhya Pradesh",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 52,
+      "protein": 7,
+      "vitamins": "B1, B3",
+      "calcium": 30,
+      "healthy_fats": 3
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Bhutte Ka Kees",
+    "meal_slot": "breakfast",
+    "region": "Central India",
+    "state": "Madhya Pradesh",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 42,
+      "protein": 10,
+      "vitamins": "A, C, B-complex, folate",
+      "calcium": 65,
+      "healthy_fats": 6
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Dal Paniya",
+    "meal_slot": "breakfast",
+    "region": "Central India",
+    "state": "Madhya Pradesh",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 37,
+      "protein": 13,
+      "vitamins": "B-complex, folate, iron-related micronutrients",
+      "calcium": 65,
+      "healthy_fats": 6
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Sabudana Khichdi",
+    "meal_slot": "breakfast",
+    "region": "Central India",
+    "state": "Madhya Pradesh",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 42,
+      "protein": 10,
+      "vitamins": "A, C, B-complex, folate",
+      "calcium": 65,
+      "healthy_fats": 6
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Dalia",
+    "meal_slot": "breakfast",
+    "region": "Central India",
+    "state": "Madhya Pradesh",
+    "diet_types": [
+      "Vegetarian"
+    ],
+    "allergens": [
+      "Gluten (wheat/barley; verify grain used)"
+    ],
+    "nutrients": {
+      "carbs": 35,
+      "protein": 11,
+      "vitamins": "B-complex, folate, iron-related micronutrients",
+      "calcium": 45,
+      "healthy_fats": 4
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Moong Dal Chilla",
+    "meal_slot": "breakfast",
+    "region": "Central India",
+    "state": "Madhya Pradesh",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 27,
+      "protein": 16,
+      "vitamins": "B-complex, folate, iron-related micronutrients",
+      "calcium": 55,
+      "healthy_fats": 5
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Vegetable Upma",
+    "meal_slot": "breakfast",
+    "region": "Central India",
+    "state": "Madhya Pradesh",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 42,
+      "protein": 10,
+      "vitamins": "A, C, K, folate",
+      "calcium": 80,
+      "healthy_fats": 6
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Sprouts Chaat",
+    "meal_slot": "breakfast",
+    "region": "Central India",
+    "state": "Madhya Pradesh",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 37,
+      "protein": 13,
+      "vitamins": "B-complex, folate, iron-related micronutrients",
+      "calcium": 65,
+      "healthy_fats": 6
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Chila",
+    "meal_slot": "breakfast",
+    "region": "Central India",
+    "state": "Chhattisgarh",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 32,
+      "protein": 13,
+      "vitamins": "B-complex, folate",
+      "calcium": 55,
+      "healthy_fats": 5
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Faraa",
+    "meal_slot": "breakfast",
+    "region": "Central India",
+    "state": "Chhattisgarh",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 42,
+      "protein": 10,
+      "vitamins": "A, C, B-complex, folate",
+      "calcium": 65,
+      "healthy_fats": 6
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Angakar Roti",
+    "meal_slot": "breakfast",
+    "region": "Central India",
+    "state": "Chhattisgarh",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan",
+      "Jain-friendly"
+    ],
+    "allergens": [
+      "Gluten (wheat/barley; verify grain used)"
+    ],
+    "nutrients": {
+      "carbs": 48,
+      "protein": 8,
+      "vitamins": "B1, B3, folate",
+      "calcium": 35,
+      "healthy_fats": 4
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Bafauri",
+    "meal_slot": "breakfast",
+    "region": "Central India",
+    "state": "Chhattisgarh",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 27,
+      "protein": 16,
+      "vitamins": "B-complex, folate, iron-related micronutrients",
+      "calcium": 55,
+      "healthy_fats": 5
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Muthia",
+    "meal_slot": "breakfast",
+    "region": "Central India",
+    "state": "Chhattisgarh",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 38,
+      "protein": 8,
+      "vitamins": "B-complex",
+      "calcium": 35,
+      "healthy_fats": 14
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Rice Porridge",
+    "meal_slot": "breakfast",
+    "region": "Central India",
+    "state": "Chhattisgarh",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan",
+      "Jain-friendly"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 40,
+      "protein": 8,
+      "vitamins": "B1, B3, folate",
+      "calcium": 45,
+      "healthy_fats": 4
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Vegetable Khichdi",
+    "meal_slot": "breakfast",
+    "region": "Central India",
+    "state": "Chhattisgarh",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan"
+    ],
+    "allergens": [],
+    "nutrients": {
+      "carbs": 42,
+      "protein": 10,
+      "vitamins": "A, C, K, folate",
+      "calcium": 80,
+      "healthy_fats": 6
+    },
+    "suited_conditions": []
+  },
+  {
+    "name": "Traditional Millet Roti",
+    "meal_slot": "breakfast",
+    "region": "Central India",
+    "state": "Chhattisgarh",
+    "diet_types": [
+      "Vegetarian",
+      "Vegan",
+      "Jain-friendly"
+    ],
+    "allergens": [
+      "Gluten (wheat/barley; verify grain used)"
+    ],
+    "nutrients": {
+      "carbs": 40,
+      "protein": 8,
+      "vitamins": "B-complex, magnesium-related micronutrients",
+      "calcium": 25,
+      "healthy_fats": 5
+    },
+    "suited_conditions": []
   }
 ];
 
 async function seedDishes(DishModel) {
   const count = await DishModel.count();
   if (count === 0) {
-    console.log(`[SEED] Seeding ${dishes.length} homemade Indian dishes into database...`);
+    console.log(`[SEED] Seeding ${dishes.length} regional breakfast dishes...`);
     await DishModel.bulkCreate(dishes);
-    console.log(`[SEED] Successfully seeded ${dishes.length} dishes.`);
+    console.log(`[SEED] Successfully seeded ${dishes.length} breakfast dishes.`);
   } else {
     console.log(`[SEED] Dishes table already contains ${count} records. Skipping seed.`);
   }

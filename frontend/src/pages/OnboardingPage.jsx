@@ -476,7 +476,7 @@ export default function OnboardingPage() {
                         Your Name *
                       </label>
                       {isDemoBasic && (
-                        <span className="text-[10px] font-bold px-2 py-0.5 rounded-full bg-amber-100 text-swasira-amber-dark border border-swasira-amber-border">
+                        <span className="text-[10px] font-bold px-2 py-0.5 rounded-md bg-amber-100 text-swasira-amber-dark border border-swasira-amber-border">
                           Demo
                         </span>
                       )}
@@ -509,7 +509,7 @@ export default function OnboardingPage() {
                     />
                     {/* Dynamic Life Stage Display */}
                     {lifeStageBadge && (
-                      <div className="mt-2 inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-swasira-mint text-swasira-teal border border-swasira-mint-border text-xs font-semibold">
+                      <div className="mt-2 inline-flex items-center gap-1.5 px-3 py-1 rounded-md bg-swasira-mint text-swasira-teal border border-swasira-mint-border text-xs font-semibold">
                         <Sparkles className="w-3.5 h-3.5 text-swasira-saffron" />
                         <span>Life Stage: {lifeStageBadge}</span>
                       </div>
@@ -582,7 +582,7 @@ export default function OnboardingPage() {
                       Conditions & Body Signals
                     </h2>
                     {isDemoConditions && (
-                      <span className="text-[10px] font-bold px-2 py-0.5 rounded-full bg-amber-100 text-swasira-amber-dark border border-swasira-amber-border">
+                      <span className="text-[10px] font-bold px-2 py-0.5 rounded-md bg-amber-100 text-swasira-amber-dark border border-swasira-amber-border">
                         Demo Pre-fill
                       </span>
                     )}

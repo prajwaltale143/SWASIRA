@@ -1,4 +1,4 @@
-# SWASIRA — Personalized Health & Nutrition Platform
+# SWASIRA: Personalized Health & Nutrition Platform
 
 *Health That Understands You*
 
@@ -20,13 +20,12 @@ This installs the required packages for the root project, backend, and frontend.
 
 ### 2. Start the Application
 
-**Option A: One-Click Launch**
+**Option A: One-Click Desktop / Folder Buttons**
 
-Double-click `start_swasira.bat` inside the project folder.
-
-The script is intended to start the backend and frontend and open the application in your browser.
-
-To stop the servers, double-click `stop_swasira.bat`.
+* **Launch:** Double-click **`Launch SWASIRA`** on your Desktop (or `start_swasira.bat` in the project root).
+  This automatically frees ports 5000 and 5173, starts both the backend API and frontend Vite servers, and opens `http://localhost:5173` in your browser.
+* **Stop:** Double-click **`Stop SWASIRA`** on your Desktop (or `stop_swasira.bat` in the project root).
+  This cleanly terminates both backend and frontend server process trees.
 
 **Option B: Terminal**
 

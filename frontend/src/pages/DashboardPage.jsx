@@ -217,7 +217,7 @@ export default function DashboardPage() {
         <div className="flex flex-col md:flex-row md:items-center justify-between gap-6 mb-8">
           <div>
             <div className="flex items-center gap-2 mb-1">
-              <span className="text-xs font-semibold px-2.5 py-0.5 rounded-full bg-swasira-teal/10 text-swasira-teal">
+              <span className="text-xs font-semibold px-2.5 py-0.5 rounded-md bg-swasira-teal/10 text-swasira-teal">
                 Today's Overview
               </span>
             </div>
@@ -326,24 +326,24 @@ export default function DashboardPage() {
             {/* User Badges Summary Row */}
             <div className="flex flex-wrap items-center gap-2.5 mb-8">
               {planData.userSummary?.diet_type && (
-                <span className="px-3.5 py-1.5 rounded-full bg-white border border-swasira-mint-border text-xs font-semibold text-swasira-teal shadow-xs">
+                <span className="px-3 py-1.5 rounded-lg bg-white border border-swasira-mint-border text-xs font-semibold text-swasira-teal shadow-xs">
                   Diet: {planData.userSummary.diet_type}
                 </span>
               )}
               {planData.lifeStage && (
-                <span className="px-3.5 py-1.5 rounded-full bg-white border border-swasira-mint-border text-xs font-semibold text-swasira-teal shadow-xs">
+                <span className="px-3 py-1.5 rounded-lg bg-white border border-swasira-mint-border text-xs font-semibold text-swasira-teal shadow-xs">
                   Stage: {planData.lifeStage}
                 </span>
               )}
               {planData.bmi && (
-                <span className="px-3.5 py-1.5 rounded-full bg-white border border-swasira-mint-border text-xs font-semibold text-swasira-teal shadow-xs">
+                <span className="px-3 py-1.5 rounded-lg bg-white border border-swasira-mint-border text-xs font-semibold text-swasira-teal shadow-xs">
                   BMI: {planData.bmi}
                 </span>
               )}
               {planData.userSummary?.conditions?.map((c, i) => (
                 <span
                   key={i}
-                  className="px-3 py-1 rounded-full bg-swasira-mint text-swasira-teal border border-swasira-mint-border text-xs font-medium"
+                  className="px-3 py-1 rounded-md bg-swasira-mint text-swasira-teal border border-swasira-mint-border text-xs font-medium"
                 >
                   {c}
                 </span>
@@ -414,13 +414,13 @@ export default function DashboardPage() {
                         {/* Status tag if completed/swapped */}
                         <div className="shrink-0 flex items-center gap-2">
                           {isDone && (
-                            <span className="inline-flex items-center gap-1 px-3 py-1 rounded-full text-xs font-semibold bg-swasira-mint text-swasira-teal border border-swasira-sage">
+                            <span className="inline-flex items-center gap-1 px-3 py-1 rounded-md text-xs font-semibold bg-swasira-mint text-swasira-teal border border-swasira-sage">
                               <CheckCircle2 className="w-3.5 h-3.5 text-swasira-sage" />
                               Done
                             </span>
                           )}
                           {isFlipped && (
-                            <span className="inline-flex items-center gap-1 px-3 py-1 rounded-full text-xs font-semibold bg-amber-100 text-swasira-amber-dark border border-swasira-amber-border">
+                            <span className="inline-flex items-center gap-1 px-3 py-1 rounded-md text-xs font-semibold bg-amber-100 text-swasira-amber-dark border border-swasira-amber-border">
                               <RefreshCw className="w-3.5 h-3.5 text-swasira-saffron" />
                               Flexed
                             </span>
@@ -581,7 +581,7 @@ export default function DashboardPage() {
                   <strong className="text-swasira-teal block mb-1">
                     The SWASIRA Consistency Mindset:
                   </strong>
-                  "Let's shift this to tomorrow" — we never believe in failure or streak guilt. Health is a lifelong lifelong companionship with your body.
+                  "Let's shift this to tomorrow": we never believe in failure or streak guilt. Health is a lifelong lifelong companionship with your body.
                 </div>
               </div>
             </div>

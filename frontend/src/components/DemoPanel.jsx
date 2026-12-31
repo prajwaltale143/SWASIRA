@@ -11,7 +11,7 @@ export default function DemoPanel({ onSelectProfile, activeProfileId }) {
     <div className="mb-6 p-4 rounded-2xl bg-amber-50/90 border border-swasira-amber-border/80 shadow-sm transition-all">
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-3">
         <div className="flex items-center gap-2">
-          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-[11px] font-bold tracking-wide uppercase bg-swasira-saffron/20 text-swasira-amber-dark border border-swasira-amber-border">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-md text-[11px] font-bold tracking-wide uppercase bg-swasira-saffron/20 text-swasira-amber-dark border border-swasira-amber-border">
             <Sparkles className="w-3 h-3 text-swasira-saffron" />
             Quick Fill
           </span>
@@ -40,7 +40,7 @@ export default function DemoPanel({ onSelectProfile, activeProfileId }) {
               key={profile.id}
               type="button"
               onClick={() => onSelectProfile(profile)}
-              className={`group inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full text-xs font-medium transition-all ${
+              className={`group inline-flex items-center gap-2 px-3 py-1.5 rounded-lg text-xs font-medium transition-all ${
                 isSelected
                   ? 'bg-swasira-teal text-white shadow-sm ring-2 ring-swasira-teal/30 scale-105'
                   : 'bg-white text-swasira-charcoal border border-swasira-amber-border hover:border-swasira-saffron hover:bg-amber-100/50'

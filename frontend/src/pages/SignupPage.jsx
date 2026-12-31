@@ -86,7 +86,7 @@ export default function SignupPage() {
             className="bg-white rounded-3xl p-8 sm:p-10 border border-swasira-mint-border shadow-soft"
           >
             <div className="text-center mb-8">
-              <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-swasira-mint text-swasira-teal border border-swasira-mint-border mb-3">
+              <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-md text-xs font-semibold bg-swasira-mint text-swasira-teal border border-swasira-mint-border mb-3">
                 <Sparkles className="w-3.5 h-3.5 text-swasira-saffron" />
                 Personalized Health
               </span>
@@ -114,7 +114,7 @@ export default function SignupPage() {
                     Full Name
                   </label>
                   {isDemoName && (
-                    <span className="text-[10px] font-bold px-2 py-0.5 rounded-full bg-amber-100 text-swasira-amber-dark border border-swasira-amber-border">
+                    <span className="text-[10px] font-bold px-2 py-0.5 rounded-md bg-amber-100 text-swasira-amber-dark border border-swasira-amber-border">
                       Demo
                     </span>
                   )}

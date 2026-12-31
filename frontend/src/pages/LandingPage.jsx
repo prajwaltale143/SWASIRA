@@ -37,9 +37,9 @@ export default function LandingPage() {
               variants={containerVariants}
               className="flex flex-col items-center"
             >
-              {/* Pill badge */}
-              <motion.div variants={itemVariants} className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/90 border border-swasira-mint-border shadow-sm mb-6">
-                <span className="w-2 h-2 rounded-full bg-swasira-saffron animate-pulse" />
+              {/* Category badge */}
+              <motion.div variants={itemVariants} className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-lg bg-white/90 border border-swasira-mint-border shadow-sm mb-6">
+                <span className="w-2 h-2 rounded-md bg-swasira-saffron animate-pulse" />
                 <span className="text-xs font-semibold tracking-wide uppercase text-swasira-teal">
                   Life-Stage Aware Nutrition
                 </span>
@@ -95,7 +95,7 @@ export default function LandingPage() {
                   <CheckCircle2 className="w-4 h-4 text-swasira-sage" /> Zero Pre-filled Guesses
                 </span>
                 <span className="flex items-center gap-1.5">
-                  <CheckCircle2 className="w-4 h-4 text-swasira-sage" /> 100% Home Cooked Flavors
+                  <CheckCircle2 className="w-4 h-4 text-swasira-sage" /> Authentic Home Cooked Recipes
                 </span>
                 <span className="flex items-center gap-1.5">
                   <CheckCircle2 className="w-4 h-4 text-swasira-sage" /> No-Shame Flex Passes
@@ -157,7 +157,7 @@ export default function LandingPage() {
                   Homemade Regional Food
                 </h3>
                 <p className="text-xs text-swasira-muted mt-2 leading-relaxed">
-                  Comforting, authentic Indian meals you actually want to eat: Moong Cheela, Palak Khichdi, Ragi Idli, and Kadhi — naturally wholesome.
+                  Comforting, authentic Indian meals you actually want to eat: Moong Cheela, Palak Khichdi, Ragi Idli, and Kadhi: naturally wholesome.
                 </p>
               </div>
 

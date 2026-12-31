@@ -54,7 +54,7 @@ export default function NutrientDonut({ nutrientTotals = {} }) {
             Balanced composite for today's plan
           </p>
         </div>
-        <span className="text-[11px] font-semibold px-2.5 py-1 bg-swasira-mint rounded-full text-swasira-teal border border-swasira-mint-border">
+        <span className="text-[11px] font-semibold px-2.5 py-1 bg-swasira-mint rounded-md text-swasira-teal border border-swasira-mint-border">
           Optimal Balance
         </span>
       </div>
